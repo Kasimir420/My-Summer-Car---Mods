@@ -12,8 +12,8 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Mountable switch, four 8 mm bolts, manual wiring and eight clips
 - [x] House power, fuse box, indicators and sounds; closing tested
 - [x] Detailed switch, fuse box and cable models, wall alignment and corrected label orientation
-- [x] Shelf relocation and two-stage grip for the reel, native carrying and direct mounting for the wall switch
-- [ ] In-game verification of wall-switch carrying, reel grip, collision behavior and exterior main-switch operation
+- [x] Shelf relocation and two-stage grip for the reel, native carrying, left-click wall switch mounting and first-person reel equip
+- [ ] In-game verification of left-click wall switch mounting, native reel carrying and first-person reel grip
 - [ ] Second pit switch inside the pit opposite the stairs, with its own manually routed cable reel
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
@@ -82,8 +82,8 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Montierbarer Schalter, vier 8-mm-Schrauben, manuelle Verkabelung und acht Clips
 - [x] Hausstrom, Sicherungskasten, Anzeigen und Geräusche; Schließen getestet
 - [x] Detaillierte Modelle für Schalter, Sicherungskasten und Kabel, wandnahe Führung und korrigierte Beschriftungen
-- [x] Neuer Regalplatz und zweistufiger Griff für die Kabelrolle, natives Tragen und direkte Montage für den Wandschalter
-- [ ] Tragen des Wandschalters, Rollengriff, Gegenstandskollision und äußeren Hauptschalter im Spiel prüfen
+- [x] Neuer Regalplatz und zweistufiger Griff für die Kabelrolle, natives Tragen, Schalter-Montage per Linksklick und sichtbares Ausrüsten der Rolle
+- [ ] Schalter-Montage per Linksklick, natives Tragen und sichtbaren Rollengriff im Spiel prüfen
 - [ ] Zweiter Schalter in der Grube gegenüber der Treppe mit eigener, manuell verlegbarer Kabelrolle
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
