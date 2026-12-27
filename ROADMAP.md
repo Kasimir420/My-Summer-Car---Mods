@@ -4,18 +4,24 @@
 
 ## English
 
-Checked items indicate implemented development features, not a released or fully validated build. Unchecked items are planned or require further testing. The first release is targeted within the next few days, subject to readiness; the full roadmap is long-term. Prices and technical details remain provisional.
+Checked items indicate implemented development features, not a released or fully validated build. Unchecked items are planned or require further testing. The roadmap includes both near-term and long-term work. Prices and technical details remain provisional.
 
 ### Garage and pit cover
 
 - [x] Motorized pit cover, colored steel slats, 4.5-second movement
 - [x] Mountable switch, four 8 mm bolts, manual wiring and eight clips
 - [x] House power, fuse box, indicators and sounds; closing tested
-- [ ] Visual improvements to switch, fuse box, cable and wall connection
+- [x] Detailed switch, fuse box and cable models, wall alignment and corrected label orientation
+- [x] Shelf relocation for unused cable reels and two-stage pickup and installation
+- [ ] In-game verification of label readability, item collision and two-stage handling
+- [ ] Second pit switch inside the pit opposite the stairs, with its own manually routed cable reel
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
-- [ ] Powered garage door, roof window, workshop lighting and ventilation
+- [ ] Powered roof window
+- [ ] Powered garage door, workshop lighting and ventilation
 
 ### Electrical infrastructure
+
+- [ ] Replaceable fuses, using original Teimo fuses if compatible
 
 - [ ] Shared electrical network, power consumption, overloads and vanilla fuse integration
 - [ ] Sockets, extension cable reels, power strips and expandable fuse panels
@@ -50,7 +56,7 @@ Checked items indicate implemented development features, not a released or fully
 
 ### Economy, maintenance and shared systems
 
-- [ ] Catalog, purchases, deliveries and balanced prices in Finnish markka
+- [ ] Order catalog for home and workshop, purchases, deliveries and balanced prices in Finnish markka
 - [ ] Shared dirt, dust, oil, cleaning and water supply simulation
 - [ ] Device wear, repairs, energy storage and assembly system
 - [ ] Consumables: cleaning fluid, degreaser, vacuum filters/bags, compressor and hydraulic oil, welding wire
@@ -60,25 +66,32 @@ Checked items indicate implemented development features, not a released or fully
 ### Compatibility and release
 
 - [ ] Validate safe single-player persistence and migration without modifying unrelated save data
-- [ ] SummerSync: host-authoritative state, installation, power, movement, ownership and late joining; test with matching builds
+- [x] SummerSync integration for host-authoritative installation, power, movement, ownership, grip state and late joining
+- [ ] Test SummerSync in-game with matching builds
 - [ ] Regression testing, performance, installation guide and first public release
 
 ---
 
 ## Deutsch
 
-Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlichten oder vollständig validierten Funktionen. Offene Punkte sind geplant oder benötigen weitere Tests. Der erste Release ist in den nächsten Tagen vorgesehen, sofern die Tests erfolgreich sind; die gesamte Roadmap ist langfristig. Preise und technische Details sind vorläufig.
+Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlichten oder vollständig validierten Funktionen. Offene Punkte sind geplant oder benötigen weitere Tests. Die Roadmap umfasst kurz- und langfristige Vorhaben. Preise und technische Details sind vorläufig.
 
 ### Garage und Grubenabdeckung
 
 - [x] Motorisierte Grubenabdeckung, farbige Stahllamellen, 4,5 Sekunden Bewegungszeit
 - [x] Montierbarer Schalter, vier 8-mm-Schrauben, manuelle Verkabelung und acht Clips
 - [x] Hausstrom, Sicherungskasten, Anzeigen und Geräusche; Schließen getestet
-- [ ] Optische Verbesserungen an Schalter, Sicherungskasten, Kabel und Wandanschluss
+- [x] Detaillierte Modelle für Schalter, Sicherungskasten und Kabel, wandnahe Führung und korrigierte Beschriftungen
+- [x] Neuer Regalplatz für unbenutzte Kabelrollen und zweistufiges Aufheben und Montieren
+- [ ] Lesbarkeit, Gegenstandskollision und zweistufige Bedienung im Spiel prüfen
+- [ ] Zweiter Schalter in der Grube gegenüber der Treppe mit eigener, manuell verlegbarer Kabelrolle
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
-- [ ] Elektrisches Garagentor, Dachfenster, Werkstattbeleuchtung und Lüftung
+- [ ] Elektrisches Dachfenster
+- [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
 
 ### Elektrische Infrastruktur
+
+- [ ] Austauschbare Sicherungen, bei technischer Eignung mit originalen Teimo-Sicherungen
 
 - [ ] Gemeinsames Stromnetz, Verbrauch, Überlastung und Original-Sicherungen
 - [ ] Steckdosen, Kabeltrommeln, Steckdosenleisten und Sicherungskastenerweiterung
@@ -113,7 +126,7 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 
 ### Wirtschaft, Wartung und gemeinsame Systeme
 
-- [ ] Katalog, Käufe, Lieferungen und ausgewogene Preise in Finnmark
+- [ ] Bestellkatalog für Haus und Werkstatt, Käufe, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Gemeinsame Schmutz-, Staub-, Öl-, Reinigungs- und Wassersimulation
 - [ ] Geräteverschleiß, Reparaturen, Energiespeicher und Montagesystem
 - [ ] Verbrauchsmaterial: Teilereiniger, Entfetter, Staubsaugerfilter/-beutel, Kompressor- und Hydrauliköl, Schweißdraht
@@ -123,5 +136,6 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 ### Kompatibilität und Release
 
 - [ ] Sichere Einzelspieler-Speicherung und Migration ohne Änderung fremder Spielstanddaten prüfen
-- [ ] SummerSync: hostautoritativer Zustand, Montage, Strom, Bewegung, Besitz und späterer Beitritt; Tests mit identischen Builds
+- [x] SummerSync-Anbindung für hostautoritative Montage, Strom, Bewegung, Besitz, Griffzustand und späteren Beitritt
+- [ ] SummerSync mit identischen Builds im Spiel prüfen
 - [ ] Regressionstests, Performance, Installationsanleitung und erster öffentlicher Release

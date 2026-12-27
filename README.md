@@ -4,7 +4,6 @@
 [English](#english) | [Deutsch](#deutsch) | [Roadmap](ROADMAP.md)
 
 > **In active development — no public release or download yet.**
-> First public release planned within the next few days, subject to testing.
 
 ## English
 MSC Quality of Life expands everyday life in 1990s Finland with interactive garage equipment, electrical installations, household appliances and property upgrades while preserving the original game's hands-on atmosphere.
@@ -12,13 +11,13 @@ MSC Quality of Life expands everyday life in 1990s Finland with interactive gara
 ### Current development features
 The first playable feature is the electric garage inspection pit cover:
 - Motorized steel slats with a 4.5-second movement cycle and individual slat colors.
-- Installable wall switch with native-style 8 mm bolts.
+- Installable wall switch with four native 8 mm bolts.
 - Manually routed electrical cable with eight mounting clips.
 - Fuse box, main switch and household electricity connection.
 - Green/open, red/closed and flashing movement indicators; lights off without power.
 - Motor and switch sounds and animated movement.
 
-Installation, wiring, power and closing have been tested in-game. Visual refinement, vehicle load handling, opening safety, persistence and multiplayer validation remain development/testing tasks.
+Installation, wiring, power and closing were confirmed in earlier in-game tests. The 0.10.6 development build moves unused cable reels to the left bay of the second-highest garage shelf. For the switch and reel, left-click picks the item up using the game's normal carrying behavior. Press F to take a firm grip, then F again at a valid mounting point. The build also corrects the mirrored Finnish labels. In-game checks for the updated controls, collision behavior, and vehicle load are pending.
 
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
@@ -31,7 +30,7 @@ Installation, wiring, power and closing have been tested in-game. Visual refinem
 Existing vanilla mechanics and items will be reused wherever practical. New equipment should have a meaningful gameplay function.
 
 ### Compatibility and availability
-Single-player is the initial testing focus. SummerSync multiplayer compatibility is a development goal, not a confirmed feature. This is an unofficial mod, not affiliated with the original game's developers.
+Single-player is the initial testing focus. The SummerSync integration synchronizes the host’s installation and ownership state. Multiplayer testing of 0.10.6 is pending. This is an unofficial mod, not affiliated with the original game's developers.
 
 **No downloadable DLL, installer or public release is available yet.** Release files and installation instructions will follow when ready. See the [Roadmap](ROADMAP.md) for detailed progress. Long-term features are not promised for the first release.
 
@@ -49,7 +48,7 @@ Die erste spielbare Funktion ist die elektrische Garagengrubenabdeckung:
 - Grün bei geöffnetem Zustand, Rot bei geschlossenem Zustand, blinkende Anzeige während der Bewegung; ohne Strom bleiben die Anzeigen aus.
 - Motor- und Schaltergeräusche sowie animierte Bewegung.
 
-Montage, Verkabelung, Stromversorgung und Schließvorgang wurden im Spiel getestet. Optische Verbesserungen, Fahrzeugbelastung, Öffnungssicherheit, Speicherung und Multiplayer-Validierung bleiben Entwicklungs- und Testaufgaben.
+Montage, Verkabelung, Stromversorgung und Schließen wurden in früheren Versionen im Spiel bestätigt. Die Entwicklungsversion 0.10.6 platziert unbenutzte Kabelrollen links auf dem zweithöchsten Garagenregal. Schalter und Rolle werden per Linksklick normal aufgenommen. F aktiviert den festen Griff, ein weiterer Druck auf F montiert den Gegenstand an einem passenden Anbringungspunkt. Gespiegelte finnische Beschriftungen sind korrigiert. Spieltests der neuen Bedienung, Kollisionen und Fahrzeugbelastung stehen aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
@@ -62,8 +61,8 @@ Montage, Verkabelung, Stromversorgung und Schließvorgang wurden im Spiel getest
 Vorhandene Gegenstände und Mechaniken werden nach Möglichkeit weiterverwendet. Neue Geräte sollen einen tatsächlichen spielerischen Nutzen haben.
 
 ### Kompatibilität und Verfügbarkeit
-Der Testfokus liegt zunächst auf dem Einzelspieler. SummerSync-Kompatibilität ist ein Entwicklungsziel und noch nicht bestätigt. Dies ist eine inoffizielle Mod ohne Verbindung zu den Entwicklern des Originalspiels.
+Der Testfokus liegt zunächst auf dem Einzelspieler. Die SummerSync-Anbindung überträgt Montagezustand und Besitz vom Host. Multiplayer-Tests mit 0.10.6 stehen aus. Dies ist eine inoffizielle Mod ohne Verbindung zu den Entwicklern des Originalspiels.
 
-**Aktuell gibt es keinen Download, keine DLL und keinen öffentlichen Release.** Der erste öffentliche Release ist in den nächsten Tagen geplant, sofern die Tests erfolgreich verlaufen. Installationsanleitungen und Release-Dateien folgen erst dann.
+**Aktuell gibt es keinen Download, keine DLL und keinen öffentlichen Release.** Installationsanleitungen und Release-Dateien folgen erst dann.
 
 Die [Roadmap](ROADMAP.md) enthält den detaillierten Fortschritt. Langfristige Funktionen sind nicht automatisch Bestandteil des ersten Releases.
