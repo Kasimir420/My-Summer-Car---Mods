@@ -13,15 +13,18 @@ Checked items indicate implemented development features, not a released or fully
 - [x] House power, fuse box, indicators and sounds; closing tested
 - [x] Detailed switch, fuse box and cable models, wall alignment and corrected label orientation
 - [x] Shelf relocation and two-stage grip for the reel, native carrying, left-click wall switch mounting and first-person reel equip
-- [ ] In-game verification of left-click wall switch mounting, native reel carrying and first-person reel grip
-- [ ] Second pit switch inside the pit opposite the stairs, with its own manually routed cable reel
+- [x] Single-player verification of switch mounting and reel handling in 0.10.8
+- [x] Second pit switch inside the pit opposite the stairs, with its own manually routed cable reel
+- [x] Manual emergency opening from inside the pit
+- [ ] Verify the new switch, cabinet and emergency opening in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
 
 ### Electrical infrastructure
 
-- [ ] Replaceable fuses, using original Teimo fuses if compatible
+- [x] Three fuse positions, cabinet status indicator and host-side integration for purchased Teimo fuses
+- [ ] Verify Teimo replacement in-game and validate the SummerSync cabinet state
 
 - [ ] Shared electrical network, power consumption, overloads and vanilla fuse integration
 - [ ] Sockets, extension cable reels, power strips and expandable fuse panels
@@ -83,15 +86,18 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Hausstrom, Sicherungskasten, Anzeigen und Geräusche; Schließen getestet
 - [x] Detaillierte Modelle für Schalter, Sicherungskasten und Kabel, wandnahe Führung und korrigierte Beschriftungen
 - [x] Neuer Regalplatz und zweistufiger Griff für die Kabelrolle, natives Tragen, Schalter-Montage per Linksklick und sichtbares Ausrüsten der Rolle
-- [ ] Schalter-Montage per Linksklick, natives Tragen und sichtbaren Rollengriff im Spiel prüfen
-- [ ] Zweiter Schalter in der Grube gegenüber der Treppe mit eigener, manuell verlegbarer Kabelrolle
+- [x] Schalter-Montage und Rollengriff in 0.10.8 im Einzelspieler bestätigt
+- [x] Zweiter Schalter in der Grube gegenüber der Treppe mit eigener, manuell verlegbarer Kabelrolle
+- [x] Manuelle Notöffnung aus der Grube
+- [ ] Zweiten Schalter, Kasten und Notöffnung im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
 
 ### Elektrische Infrastruktur
 
-- [ ] Austauschbare Sicherungen, bei technischer Eignung mit originalen Teimo-Sicherungen
+- [x] Drei Sicherungsplätze, Statusanzeige und Host-Anbindung für gekaufte Teimo-Sicherungen
+- [ ] Teimo-Ersatz im Spiel und Kastenzustand mit SummerSync prüfen
 
 - [ ] Gemeinsames Stromnetz, Verbrauch, Überlastung und Original-Sicherungen
 - [ ] Steckdosen, Kabeltrommeln, Steckdosenleisten und Sicherungskastenerweiterung
