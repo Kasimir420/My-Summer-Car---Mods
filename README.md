@@ -17,7 +17,7 @@ The first playable feature is the electric garage inspection pit cover:
 - Green/open, red/closed and flashing movement indicators; lights off without power.
 - Motor and switch sounds and animated movement.
 
-Installation, wiring, power and closing were confirmed in earlier in-game tests. The 0.10.6 development build moves unused cable reels to the left bay of the second-highest garage shelf. For the switch and reel, left-click picks the item up using the game's normal carrying behavior. Press F to take a firm grip, then F again at a valid mounting point. The build also corrects the mirrored Finnish labels. In-game checks for the updated controls, collision behavior, and vehicle load are pending.
+Installation, wiring, power and closing were confirmed in earlier in-game tests. The 0.10.6 development build moves unused cable reels to the left bay of the second-highest garage shelf. The 0.10.7 interaction hotfix restores native wall-switch carrying. Press F at the bracket to install the switch. Only the cable reel uses a firm grip before wiring. The exterior main switch can be targeted in tool mode. The Finnish label corrections were confirmed in 0.10.6. In-game checks for the hotfix and vehicle load are pending.
 
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
@@ -30,7 +30,7 @@ Installation, wiring, power and closing were confirmed in earlier in-game tests.
 Existing vanilla mechanics and items will be reused wherever practical. New equipment should have a meaningful gameplay function.
 
 ### Compatibility and availability
-Single-player is the initial testing focus. The SummerSync integration synchronizes the host’s installation and ownership state. Multiplayer testing of 0.10.6 is pending. This is an unofficial mod, not affiliated with the original game's developers.
+Single-player is the initial testing focus. The SummerSync integration synchronizes the host’s installation and ownership state. Multiplayer testing of 0.10.7 is pending. This is an unofficial mod, not affiliated with the original game's developers.
 
 **No downloadable DLL, installer or public release is available yet.** Release files and installation instructions will follow when ready. See the [Roadmap](ROADMAP.md) for detailed progress. Long-term features are not promised for the first release.
 
@@ -48,7 +48,7 @@ Die erste spielbare Funktion ist die elektrische Garagengrubenabdeckung:
 - Grün bei geöffnetem Zustand, Rot bei geschlossenem Zustand, blinkende Anzeige während der Bewegung; ohne Strom bleiben die Anzeigen aus.
 - Motor- und Schaltergeräusche sowie animierte Bewegung.
 
-Montage, Verkabelung, Stromversorgung und Schließen wurden in früheren Versionen im Spiel bestätigt. Die Entwicklungsversion 0.10.6 platziert unbenutzte Kabelrollen links auf dem zweithöchsten Garagenregal. Schalter und Rolle werden per Linksklick normal aufgenommen. F aktiviert den festen Griff, ein weiterer Druck auf F montiert den Gegenstand an einem passenden Anbringungspunkt. Gespiegelte finnische Beschriftungen sind korrigiert. Spieltests der neuen Bedienung, Kollisionen und Fahrzeugbelastung stehen aus.
+Montage, Verkabelung, Stromversorgung und Schließen wurden in früheren Versionen im Spiel bestätigt. Die Entwicklungsversion 0.10.6 platziert unbenutzte Kabelrollen links auf dem zweithöchsten Garagenregal. 0.10.7 stellt das native Tragen des Wandschalters wieder her. F montiert ihn direkt an der Halterung. Nur die Kabelrolle verwendet vor dem Verlegen den festen Griff. Der äußere Hauptschalter lässt sich auch im Werkzeugmodus anvisieren. Die korrigierten finnischen Beschriftungen wurden in 0.10.6 bestätigt. Spieltests des Hotfixes und der Fahrzeugbelastung stehen aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
@@ -61,7 +61,7 @@ Montage, Verkabelung, Stromversorgung und Schließen wurden in früheren Version
 Vorhandene Gegenstände und Mechaniken werden nach Möglichkeit weiterverwendet. Neue Geräte sollen einen tatsächlichen spielerischen Nutzen haben.
 
 ### Kompatibilität und Verfügbarkeit
-Der Testfokus liegt zunächst auf dem Einzelspieler. Die SummerSync-Anbindung überträgt Montagezustand und Besitz vom Host. Multiplayer-Tests mit 0.10.6 stehen aus. Dies ist eine inoffizielle Mod ohne Verbindung zu den Entwicklern des Originalspiels.
+Der Testfokus liegt zunächst auf dem Einzelspieler. Die SummerSync-Anbindung überträgt Montagezustand und Besitz vom Host. Multiplayer-Tests mit 0.10.7 stehen aus. Dies ist eine inoffizielle Mod ohne Verbindung zu den Entwicklern des Originalspiels.
 
 **Aktuell gibt es keinen Download, keine DLL und keinen öffentlichen Release.** Installationsanleitungen und Release-Dateien folgen erst dann.
 
