@@ -17,7 +17,8 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Second pit switch inside the pit opposite the stairs, with its own manually routed cable reel
 - [x] Manual emergency opening from inside the pit
 - [x] Interchangeable cable reels, fixed pit feed and travel-based obstruction checks
-- [ ] Verify the new switch, cabinet, interchangeable reels and emergency opening in-game
+- [x] Interchangeable switches, wiring before mounting and local headroom protection
+- [ ] Verify stair collisions, crouch states, free assembly and emergency opening in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -91,7 +92,8 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Zweiter Schalter in der Grube gegenüber der Treppe mit eigener, manuell verlegbarer Kabelrolle
 - [x] Manuelle Notöffnung aus der Grube
 - [x] Austauschbare Kabelrollen, feste Zuleitung zur Grube und Hindernisprüfung im Fahrweg
-- [ ] Zweiten Schalter, Kasten, Rollentausch und Notöffnung im Spiel prüfen
+- [x] Austauschbare Schalter, Verkabelung vor der Montage und lokaler Kopfschutz
+- [ ] Treppenkollision, Duckstufen, freie Montage und Notöffnung im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
