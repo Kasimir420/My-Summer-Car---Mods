@@ -24,7 +24,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Actual motor runtime and host-authoritative travel duration verified offline in 0.11.4
 - [x] EPC10 record ordering and migration verified offline
 - [x] English and German native settings, sprint-to-stand and revised cable brackets implemented
-- [ ] Verify electricity bills, cable geometry, controls, Save Manager publication and SummerSync in-game
+- [x] English default, German localization and settings categories confirmed in-game with 0.11.4
+- [x] Reworked cable geometry and eight distinct installation targets per route checked offline in 0.11.5
+- [ ] Verify electricity bills, cable fit and installation, controls, Save Manager publication and SummerSync in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -105,7 +107,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Tatsächliche Motorlaufzeit und vom Host vorgegebene Fahrzeit in 0.11.4 offline geprüft
 - [x] Sortierunabhängige EPC10-Datensätze und Migration offline geprüft
 - [x] Englische und deutsche native Einstellungen, Aufstehen per Sprinttaste und korrigierte Kabelhalterungen implementiert
-- [ ] Stromrechnung, Kabelgeometrie, Steuerung, Save-Manager-Veröffentlichung und SummerSync im Spiel prüfen
+- [x] Englische Standardsprache, deutsche Übersetzung und Kategorien mit 0.11.4 im Spiel bestätigt
+- [x] Überarbeitete Kabelgeometrie und acht getrennte Verlegeziele je Trasse mit 0.11.5 offline geprüft
+- [ ] Stromrechnung, Sitz und Bedienbarkeit der Kabel, Steuerung, Save-Manager-Veröffentlichung und SummerSync im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
