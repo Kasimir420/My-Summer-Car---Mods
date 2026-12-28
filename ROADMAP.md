@@ -29,7 +29,8 @@ Checked items indicate implemented development features, not a released or fully
 - [x] EPC10 world verification and full and partial installations exercised across fresh test processes
 - [x] Ribbed conduit, small saddle screws and the extra garage-switch saddle implemented
 - [x] Garage initialization with protected save data checked against both 0.11.6 and 0.11.7 offline
-- [ ] Verify protected mode, the actual toilet save, full restart, conduit appearance, Save Manager publication and SummerSync in-game
+- [x] Cable saddle spike regression reproduced and corrected in the managed mesh buffers
+- [ ] Verify native rendering, toilet save and full restart, Save Manager publication and SummerSync in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -115,7 +116,8 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] EPC10-Weltzuordnung sowie fertige Anlagen und Teilmontage in neu gestarteten Testprozessen geprüft
 - [x] Wellrohr, kleine Befestigungsschrauben und zusätzliche Schelle am Garagenschalter umgesetzt
 - [x] Garagenaufbau bei geschützten Montagedaten offline gegen 0.11.6 und 0.11.7 geprüft
-- [ ] Temporären Betrieb, Toilettenspeichern, vollständigen Neustart, Kabeloptik, Save-Manager-Veröffentlichung und SummerSync im Spiel prüfen
+- [x] Dreiecksspitzen der Kabelschellen in den verwalteten Mesh-Puffern reproduziert und korrigiert
+- [ ] Native Darstellung, Toilettenspeichern und vollständigen Neustart, Save-Manager-Veröffentlichung und SummerSync im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
