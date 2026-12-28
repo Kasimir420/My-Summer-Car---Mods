@@ -18,7 +18,10 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Manual emergency opening from inside the pit
 - [x] Interchangeable cable reels, fixed pit feed and travel-based obstruction checks
 - [x] Interchangeable switches, wiring before mounting and local headroom protection
-- [ ] Verify stair collisions, crouch states, free assembly and emergency opening in-game
+- [x] Pit collision and crouch behavior confirmed in single-player with 0.11.2
+- [x] Power-independent emergency opening, cable clip alignment and flush floor entry implemented in 0.11.3
+- [x] EPC9 migration with backups outside managed worlds verified offline
+- [ ] Verify 0.11.3 emergency opening, cable details and Save Manager publication in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -93,7 +96,10 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Manuelle Notöffnung aus der Grube
 - [x] Austauschbare Kabelrollen, feste Zuleitung zur Grube und Hindernisprüfung im Fahrweg
 - [x] Austauschbare Schalter, Verkabelung vor der Montage und lokaler Kopfschutz
-- [ ] Treppenkollision, Duckstufen, freie Montage und Notöffnung im Spiel prüfen
+- [x] Grubenkollision und Duckstufen mit 0.11.2 im Einzelspieler bestätigt
+- [x] Stromunabhängige Notöffnung, ausgerichtete Kabelschellen und bündige Bodendurchführung in 0.11.3 umgesetzt
+- [x] EPC9-Migration mit Sicherungen außerhalb verwalteter Welten offline geprüft
+- [ ] Notöffnung, Kabeldetails und Save-Manager-Veröffentlichung mit 0.11.3 im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
