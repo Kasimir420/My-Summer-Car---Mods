@@ -26,7 +26,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] English and German native settings, sprint-to-stand and revised cable brackets implemented
 - [x] English default, German localization and settings categories confirmed in-game with 0.11.4
 - [x] Reworked cable geometry and eight distinct installation targets per route checked offline in 0.11.5
-- [ ] Verify electricity bills, cable fit and installation, controls, Save Manager publication and SummerSync in-game
+- [x] EPC10 world verification and full and partial installations exercised across fresh test processes
+- [x] Ribbed conduit, small saddle screws and the extra garage-switch saddle implemented
+- [ ] Verify the actual toilet save, full restart, conduit appearance, electricity bills, Save Manager publication and SummerSync in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -109,7 +111,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Englische und deutsche native Einstellungen, Aufstehen per Sprinttaste und korrigierte Kabelhalterungen implementiert
 - [x] Englische Standardsprache, deutsche Übersetzung und Kategorien mit 0.11.4 im Spiel bestätigt
 - [x] Überarbeitete Kabelgeometrie und acht getrennte Verlegeziele je Trasse mit 0.11.5 offline geprüft
-- [ ] Stromrechnung, Sitz und Bedienbarkeit der Kabel, Steuerung, Save-Manager-Veröffentlichung und SummerSync im Spiel prüfen
+- [x] EPC10-Weltzuordnung sowie fertige Anlagen und Teilmontage in neu gestarteten Testprozessen geprüft
+- [x] Wellrohr, kleine Befestigungsschrauben und zusätzliche Schelle am Garagenschalter umgesetzt
+- [ ] Toilettenspeichern, vollständigen Neustart, Kabeloptik, Stromrechnung, Save-Manager-Veröffentlichung und SummerSync im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
