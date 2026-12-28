@@ -33,7 +33,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Corrected cable geometry and appearance confirmed in-game with 0.11.8
 - [x] Wall fit, right-hand cable saddle and distant mesh budget checked offline with 0.11.9
 - [x] Repositioned switch assemblies, simple cable meshes and fewer renderers verified offline with 0.11.10
-- [ ] Verify 0.11.10 wall fit and frame timing, plus full restart and SummerSync in-game
+- [x] Both bracket positions and improved performance confirmed in-game with 0.11.10
+- [x] Verified native save binding across fresh processes and atomic update failures checked offline with 0.11.11
+- [ ] Verify the full save and restart cycle in Vanilla, optional Save Manager 0.1.13 profiles and SummerSync in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -123,7 +125,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Korrigierte Kabelgeometrie und -optik mit 0.11.8 im Spiel bestätigt
 - [x] Wandanschluss, rechte Kabelschelle und Distanz-Meshes mit 0.11.9 offline geprüft
 - [x] Versetzte Schalterbaugruppen, einfache Kabelgeometrie und weniger Renderer mit 0.11.10 offline geprüft
-- [ ] Wandkontakt und Bildzeiten mit 0.11.10 sowie vollständigen Neustart und SummerSync im Spiel prüfen
+- [x] Beide Schalterpositionen und verbesserte Performance mit 0.11.10 im Spiel bestätigt
+- [x] Verifizierte Weltzuordnung über Prozessneustarts und fehlgeschlagene atomare Schreibvorgänge mit 0.11.11 offline geprüft
+- [ ] Vollständigen Speicherzyklus mit Neustart in Vanilla und optionalen Save Manager 0.1.13-Profilen sowie SummerSync im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
