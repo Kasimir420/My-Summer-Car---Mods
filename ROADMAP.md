@@ -21,7 +21,10 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Pit collision and crouch behavior confirmed in single-player with 0.11.2
 - [x] Power-independent emergency opening, cable clip alignment and flush floor entry implemented in 0.11.3
 - [x] EPC9 migration with backups outside managed worlds verified offline
-- [ ] Verify 0.11.3 emergency opening, cable details and Save Manager publication in-game
+- [x] Actual motor runtime and host-authoritative travel duration verified offline in 0.11.4
+- [x] EPC10 record ordering and migration verified offline
+- [x] English and German native settings, sprint-to-stand and revised cable brackets implemented
+- [ ] Verify electricity bills, cable geometry, controls, Save Manager publication and SummerSync in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -99,7 +102,10 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Grubenkollision und Duckstufen mit 0.11.2 im Einzelspieler bestätigt
 - [x] Stromunabhängige Notöffnung, ausgerichtete Kabelschellen und bündige Bodendurchführung in 0.11.3 umgesetzt
 - [x] EPC9-Migration mit Sicherungen außerhalb verwalteter Welten offline geprüft
-- [ ] Notöffnung, Kabeldetails und Save-Manager-Veröffentlichung mit 0.11.3 im Spiel prüfen
+- [x] Tatsächliche Motorlaufzeit und vom Host vorgegebene Fahrzeit in 0.11.4 offline geprüft
+- [x] Sortierunabhängige EPC10-Datensätze und Migration offline geprüft
+- [x] Englische und deutsche native Einstellungen, Aufstehen per Sprinttaste und korrigierte Kabelhalterungen implementiert
+- [ ] Stromrechnung, Kabelgeometrie, Steuerung, Save-Manager-Veröffentlichung und SummerSync im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
