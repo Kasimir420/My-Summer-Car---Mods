@@ -16,7 +16,8 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Single-player verification of switch mounting and reel handling in 0.10.8
 - [x] Second pit switch inside the pit opposite the stairs, with its own manually routed cable reel
 - [x] Manual emergency opening from inside the pit
-- [ ] Verify the new switch, cabinet and emergency opening in-game
+- [x] Interchangeable cable reels, fixed pit feed and travel-based obstruction checks
+- [ ] Verify the new switch, cabinet, interchangeable reels and emergency opening in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -89,7 +90,8 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Schalter-Montage und Rollengriff in 0.10.8 im Einzelspieler bestätigt
 - [x] Zweiter Schalter in der Grube gegenüber der Treppe mit eigener, manuell verlegbarer Kabelrolle
 - [x] Manuelle Notöffnung aus der Grube
-- [ ] Zweiten Schalter, Kasten und Notöffnung im Spiel prüfen
+- [x] Austauschbare Kabelrollen, feste Zuleitung zur Grube und Hindernisprüfung im Fahrweg
+- [ ] Zweiten Schalter, Kasten, Rollentausch und Notöffnung im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
