@@ -32,7 +32,8 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Cable saddle spike regression reproduced and corrected in the managed mesh buffers
 - [x] Corrected cable geometry and appearance confirmed in-game with 0.11.8
 - [x] Wall fit, right-hand cable saddle and distant mesh budget checked offline with 0.11.9
-- [ ] Verify 0.11.9 wall fit, distance transitions and frame timing, plus full restart and SummerSync in-game
+- [x] Repositioned switch assemblies, simple cable meshes and fewer renderers verified offline with 0.11.10
+- [ ] Verify 0.11.10 wall fit and frame timing, plus full restart and SummerSync in-game
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -121,7 +122,8 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Dreiecksspitzen der Kabelschellen in den verwalteten Mesh-Puffern reproduziert und korrigiert
 - [x] Korrigierte Kabelgeometrie und -optik mit 0.11.8 im Spiel bestätigt
 - [x] Wandanschluss, rechte Kabelschelle und Distanz-Meshes mit 0.11.9 offline geprüft
-- [ ] Wandkontakt, Distanzübergänge und Bildzeiten mit 0.11.9 sowie vollständigen Neustart und SummerSync im Spiel prüfen
+- [x] Versetzte Schalterbaugruppen, einfache Kabelgeometrie und weniger Renderer mit 0.11.10 offline geprüft
+- [ ] Wandkontakt und Bildzeiten mit 0.11.10 sowie vollständigen Neustart und SummerSync im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
