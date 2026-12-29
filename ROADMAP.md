@@ -48,7 +48,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Native second forward gear, engine shutdown path and two-language settings checked offline in 0.12.0
 - [x] Second gear selection confirmed in-game with 0.12.0
 - [x] Engine-start action reload reproduced offline and live propulsion binding corrected in 0.12.1
-- [ ] Verify 0.12.1 handling, top speed, dynamic engine audio and native restart in-game
+- [x] Basic boat upgrade confirmed in-game with 0.12.1
+- [x] Higher minimum speed, low-speed stalling and configurable native fuel consumption checked offline in 0.12.2
+- [ ] Verify the refined stalling threshold and fuel consumption in-game
 
 ### Electrical infrastructure
 
@@ -150,7 +152,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Zweiten Vorwärtsgang am nativen Schalthebel, Abschaltpfad und zweisprachige Einstellungen mit 0.12.0 offline geprüft
 - [x] Wahl des zweiten Gangs mit 0.12.0 im Spiel bestätigt
 - [x] Neuladen der Aktionen beim Motorstart offline reproduziert und Schubanbindung mit 0.12.1 korrigiert
-- [ ] Fahrverhalten, Höchstgeschwindigkeit, Motorgeräusch und nativen Neustart mit 0.12.1 im Spiel prüfen
+- [x] Grundfunktion des Boots-Upgrades mit 0.12.1 im Spiel bestätigt
+- [x] Höheres Mindesttempo, Abwürgen bei Restfahrt und einstellbaren nativen Kraftstoffverbrauch mit 0.12.2 offline geprüft
+- [ ] Abwürggrenze und Verbrauch mit 0.12.2 im Spiel prüfen
 
 ### Elektrische Infrastruktur
 
