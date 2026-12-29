@@ -36,11 +36,17 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Both bracket positions and improved performance confirmed in-game with 0.11.10
 - [x] Verified native save binding across fresh processes and atomic update failures checked offline with 0.11.11
 - [x] Single-player world keys via MSCLoader, legacy backup and repeated independent process restarts checked offline with 0.11.12
-- [ ] Verify the 0.11.12 save and restart cycle in Vanilla and optional Save Manager 0.1.13 profiles in-game
+- [x] Persistence of the fully installed pit cover confirmed in-game with 0.11.12
+- [ ] Verify the full save and restart cycle with optional Save Manager 0.1.13 profiles in-game
 - [ ] Verify SummerSync in-game in a later test phase
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
+
+### Boat
+
+- [x] Native second forward gear, engine shutdown path and two-language settings checked offline in 0.12.0
+- [ ] Verify handling, top speed, dynamic engine audio and native restart in-game
 
 ### Electrical infrastructure
 
@@ -130,11 +136,17 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Beide Schalterpositionen und verbesserte Performance mit 0.11.10 im Spiel bestätigt
 - [x] Verifizierte Weltzuordnung über Prozessneustarts und fehlgeschlagene atomare Schreibvorgänge mit 0.11.11 offline geprüft
 - [x] Einzelspieler-Weltkennung über MSCLoader, Altsicherung und wiederholte Prozessneustarts mit 0.11.12 offline geprüft
-- [ ] Speicherzyklus und Neustart mit 0.11.12 in Vanilla und optionalen Save Manager 0.1.13-Profilen im Spiel prüfen
+- [x] Speicherung der vollständig montierten Grubenabdeckung mit 0.11.12 im Spiel bestätigt
+- [ ] Vollständigen Speicherzyklus und Neustart mit optionalen Save Manager 0.1.13-Profilen im Spiel prüfen
 - [ ] SummerSync in einer späteren Testphase im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
+
+### Boot
+
+- [x] Zweiten Vorwärtsgang am nativen Schalthebel, Abschaltpfad und zweisprachige Einstellungen mit 0.12.0 offline geprüft
+- [ ] Fahrverhalten, Höchstgeschwindigkeit, Motorgeräusch und nativen Neustart im Spiel prüfen
 
 ### Elektrische Infrastruktur
 
