@@ -35,7 +35,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Repositioned switch assemblies, simple cable meshes and fewer renderers verified offline with 0.11.10
 - [x] Both bracket positions and improved performance confirmed in-game with 0.11.10
 - [x] Verified native save binding across fresh processes and atomic update failures checked offline with 0.11.11
-- [ ] Verify the full save and restart cycle in Vanilla, optional Save Manager 0.1.13 profiles and SummerSync in-game
+- [x] Single-player world keys via MSCLoader, legacy backup and repeated independent process restarts checked offline with 0.11.12
+- [ ] Verify the 0.11.12 save and restart cycle in Vanilla and optional Save Manager 0.1.13 profiles in-game
+- [ ] Verify SummerSync in-game in a later test phase
 - [ ] Validate vehicle loads, obstacle detection, opening safety and save/load
 - [ ] Powered roof window
 - [ ] Powered garage door, workshop lighting and ventilation
@@ -127,7 +129,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Versetzte Schalterbaugruppen, einfache Kabelgeometrie und weniger Renderer mit 0.11.10 offline geprüft
 - [x] Beide Schalterpositionen und verbesserte Performance mit 0.11.10 im Spiel bestätigt
 - [x] Verifizierte Weltzuordnung über Prozessneustarts und fehlgeschlagene atomare Schreibvorgänge mit 0.11.11 offline geprüft
-- [ ] Vollständigen Speicherzyklus mit Neustart in Vanilla und optionalen Save Manager 0.1.13-Profilen sowie SummerSync im Spiel prüfen
+- [x] Einzelspieler-Weltkennung über MSCLoader, Altsicherung und wiederholte Prozessneustarts mit 0.11.12 offline geprüft
+- [ ] Speicherzyklus und Neustart mit 0.11.12 in Vanilla und optionalen Save Manager 0.1.13-Profilen im Spiel prüfen
+- [ ] SummerSync in einer späteren Testphase im Spiel prüfen
 - [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
 - [ ] Elektrisches Dachfenster
 - [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
