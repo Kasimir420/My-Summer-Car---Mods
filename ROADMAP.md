@@ -50,7 +50,7 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Engine-start action reload reproduced offline and live propulsion binding corrected in 0.12.1
 - [x] Basic boat upgrade confirmed in-game with 0.12.1
 - [x] Higher minimum speed, low-speed stalling and configurable native fuel consumption checked offline in 0.12.2
-- [ ] Verify the refined stalling threshold and fuel consumption in-game
+- [x] Boat upgrade confirmed in-game with 0.12.2
 
 ### Electrical infrastructure
 
@@ -75,6 +75,9 @@ Checked items indicate implemented development features, not a released or fully
 - [ ] Long-term: vehicle lift, tire changer, welder, overhead crane and engine diagnostics
 
 ### Home and comfort
+
+- [x] Native sleep interaction added to the white double bed in 0.13.0
+- [ ] Verify the white bed in single-player and all white/blue combinations with SummerSync
 
 - [ ] Coffee machine, microwave, kettle, digital alarm clock and desk fan
 - [ ] Electric shutters, freezer, dishwasher and garage refrigerator
@@ -154,7 +157,7 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Neuladen der Aktionen beim Motorstart offline reproduziert und Schubanbindung mit 0.12.1 korrigiert
 - [x] Grundfunktion des Boots-Upgrades mit 0.12.1 im Spiel bestätigt
 - [x] Höheres Mindesttempo, Abwürgen bei Restfahrt und einstellbaren nativen Kraftstoffverbrauch mit 0.12.2 offline geprüft
-- [ ] Abwürggrenze und Verbrauch mit 0.12.2 im Spiel prüfen
+- [x] Boots-Upgrade mit 0.12.2 im Spiel bestätigt
 
 ### Elektrische Infrastruktur
 
@@ -179,6 +182,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [ ] Langfristig: Hebebühne, Reifenmontiermaschine, Schweißgerät, Deckenkran und Motordiagnosestation
 
 ### Haus und Wohnkomfort
+
+- [x] Native Schlafinteraktion am weißen Doppelbett in 0.13.0 umgesetzt
+- [ ] Weißes Bett im Einzelspieler und alle Kombinationen mit dem blauen Bett in SummerSync prüfen
 
 - [ ] Kaffeemaschine, Mikrowelle, Wasserkocher, digitaler Wecker und Tischventilator
 - [ ] Elektrische Rollläden, Gefriertruhe, Geschirrspüler und Garagenkühlschrank
