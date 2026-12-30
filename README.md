@@ -21,7 +21,11 @@ Installation, wiring, power and closing were confirmed in earlier in-game tests.
 
 In-game feedback confirmed that the fully installed pit cover persisted with 0.11.12. Development build 0.12.0 adds a standalone single-player boat upgrade. The original gear selector gains a second forward gear with a default target speed increase of 35%, reduced launch thrust, load-dependent stalling and dynamic engine pitch using the original motor audio. The boat upgrade stays inactive during SummerSync sessions. Testing with 0.12.0 confirmed second gear selection but found no change in propulsion or sound. The first engine start was replacing the modified PlayMaker actions. The 0.12.1 hotfix connects to the live motor actions after native activation. In-game feedback confirmed that the boat upgrade works in 0.12.1. Build 0.12.2 raises the default minimum speed in second gear to 50% of first gear top speed and applies 10% more fuel consumption at the same engine RPM. The default second-gear top speed target stays at +35%. The 0.12.2 boat upgrade was confirmed in-game.
 
-Build 0.13.0 makes the white double bed in the main bedroom usable through the original sleep interaction. It follows one shared lying position like the blue bed and uses the existing SummerSync sleep flow for hosts and guests. Single-player and multiplayer testing are pending.
+Build 0.13.0 makes the white double bed in the main bedroom usable through the original sleep interaction. It follows one shared lying position like the blue bed and uses the existing SummerSync sleep flow for hosts and guests. Single-player testing confirmed the white bed works in-game. Multiplayer testing remains pending.
+
+### In development: 0.14.0 — KOTI & KORJAAMO
+
+The 1995 home and workshop mail-order catalog has an approved physical 3D design and interactive browser prototype with 73 planned products across five categories. In-game integration is currently underway: a movable catalog, interactive double-page reading view, page turning, shared product selection, world-specific persistence and planned SummerSync support. Unfinished products retain placeholders. Actual orders, payment and delivery will follow in a later phase; products will be implemented individually. The catalog is not yet verified in-game.
 
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
@@ -56,7 +60,11 @@ Montage, Verkabelung, Stromversorgung und Schließen wurden in früheren Version
 
 Im Spiel wurde bestätigt, dass die vollständig montierte Grubenabdeckung mit 0.11.12 gespeichert blieb. Entwicklungsbuild 0.12.0 ergänzt ein eigenständiges Boots-Upgrade für den Einzelspieler. Der originale Schalthebel erhält einen zweiten Vorwärtsgang mit standardmäßig 35 % höherer Zielgeschwindigkeit, geringerem Anfahrschub, lastabhängigem Abwürgen und dynamischer Tonhöhe der originalen Motorgeräusche. In SummerSync-Sitzungen bleibt das Boots-Upgrade inaktiv. Im Spiel ließ sich der zweite Gang mit 0.12.0 auswählen, ohne Schub oder Geräusch zu ändern. Beim ersten Motorstart ersetzte PlayMaker die modifizierten Aktionen. 0.12.1 bindet den Schub nach der nativen Aktivierung an die live verwendeten Motoraktionen. Die Grundfunktion des Boots-Upgrades mit 0.12.1 wurde im Spiel bestätigt. 0.12.2 erhöht das Standard-Mindesttempo im zweiten Gang auf 50 % der Höchstgeschwindigkeit im ersten Gang und setzt bei gleicher Drehzahl 10 % Mehrverbrauch an. Die angestrebte Höchstgeschwindigkeit im zweiten Gang bleibt standardmäßig bei +35 %. Das Boots-Upgrade mit 0.12.2 wurde im Spiel bestätigt.
 
-0.13.0 macht das weiße Doppelbett im großen Schlafzimmer über die native Schlafinteraktion benutzbar. Es verwendet eine gemeinsame Liegeposition wie das blaue Bett und nutzt den vorhandenen SummerSync-Schlafablauf für Host und Mitspieler. Ingame- und Multiplayer-Tests stehen aus.
+0.13.0 macht das weiße Doppelbett im großen Schlafzimmer über die native Schlafinteraktion benutzbar. Es verwendet eine gemeinsame Liegeposition wie das blaue Bett und nutzt den vorhandenen SummerSync-Schlafablauf für Host und Mitspieler. Die Funktion des weißen Betts wurde im Einzelspieler bestätigt. Multiplayer-Tests stehen weiterhin aus.
+
+### In Entwicklung: 0.14.0 — KOTI & KORJAAMO
+
+Das physische 3D-Design und der interaktive Browserprototyp des Haus- und Werkstatt-Versandkatalogs von 1995 mit 73 geplanten Produkten in fünf Kategorien sind abgenommen. Die Spielintegration läuft: beweglicher Katalog, interaktive Doppelseitenansicht, Umblättern, gemeinsame Produktauswahl, weltbezogene Speicherung und geplante SummerSync-Unterstützung. Unfertige Produkte behalten Platzhalter. Bestellungen, Bezahlung und Lieferungen folgen in einer späteren Phase; Produkte werden einzeln umgesetzt. Der Katalog ist noch nicht im Spiel bestätigt.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
