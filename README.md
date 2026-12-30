@@ -25,7 +25,7 @@ Build 0.13.0 makes the white double bed in the main bedroom usable through the o
 
 ### In development: 0.14.0 — KOTI & KORJAAMO
 
-The 1995 home and workshop mail-order catalog has an approved physical 3D design and interactive browser prototype with 73 planned products across five categories. In-game integration is currently underway: a movable catalog, interactive double-page reading view, page turning, shared product selection, world-specific persistence and planned SummerSync support. Unfinished products retain placeholders. Actual orders, payment and delivery will follow in a later phase; products will be implemented individually. The catalog is not yet verified in-game.
+Development build 0.14.0 integrates the 1995 mail-order catalog. The physical catalog starts on the living-room table. Its reader offers 42 pages with 73 products across five categories in English and German. Selection, quantities and the total in Finnish marks are available to test. Catalog position and selection use the current world's MSCLoader save. SummerSync support coordinates reading access and shared choices through the host. Single-player and multiplayer playtests are pending. Ordering, payment and delivery are planned for Phase 4.
 
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
@@ -64,7 +64,7 @@ Im Spiel wurde bestätigt, dass die vollständig montierte Grubenabdeckung mit 0
 
 ### In Entwicklung: 0.14.0 — KOTI & KORJAAMO
 
-Das physische 3D-Design und der interaktive Browserprototyp des Haus- und Werkstatt-Versandkatalogs von 1995 mit 73 geplanten Produkten in fünf Kategorien sind abgenommen. Die Spielintegration läuft: beweglicher Katalog, interaktive Doppelseitenansicht, Umblättern, gemeinsame Produktauswahl, weltbezogene Speicherung und geplante SummerSync-Unterstützung. Unfertige Produkte behalten Platzhalter. Bestellungen, Bezahlung und Lieferungen folgen in einer späteren Phase; Produkte werden einzeln umgesetzt. Der Katalog ist noch nicht im Spiel bestätigt.
+Entwicklungsbuild 0.14.0 integriert den Versandkatalog von 1995. Der physische Katalog liegt anfangs auf dem Wohnzimmertisch. Die Leseansicht enthält 42 Seiten mit 73 Artikeln in fünf Kategorien auf Englisch und Deutsch. Auswahl, Mengen und die Summe in Finnmark sind testbar. Position und Auswahl werden über MSCLoader in der jeweiligen Welt gespeichert. Die SummerSync-Anbindung koordiniert Lesezugriff und gemeinsame Auswahl über den Host. Einzelspieler- und Multiplayer-Spieltests stehen aus. Bestellungen, Bezahlung und Lieferungen sind für Phase 4 vorgesehen.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.

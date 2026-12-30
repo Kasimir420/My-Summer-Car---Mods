@@ -95,9 +95,9 @@ Checked items indicate implemented development features, not a released or fully
 ### Economy, maintenance and shared systems
 
 - [x] KOTI & KORJAAMO: physical 3D design and interactive browser prototype approved (73 planned products, five categories; design only)
-- [ ] 0.14.0: physical catalog and interactive reading view — integration underway
-- [ ] World-specific persistence, exclusive reading access and shared selection with SummerSync
-- [ ] In-game catalog validation
+- [x] 0.14.0: physical catalog and bilingual interactive reading view
+- [x] World-specific persistence, exclusive reading access and shared selection implemented for SummerSync
+- [ ] In-game catalog validation in single-player and SummerSync, including inventory compatibility
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
 - [ ] Deferred: movable original garage catalog, preserving vanilla ordering
@@ -210,9 +210,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 ### Wirtschaft, Wartung und gemeinsame Systeme
 
 - [x] KOTI & KORJAAMO: physisches 3D-Design und interaktiver Browserprototyp abgenommen (73 geplante Produkte, fünf Kategorien; nur Design)
-- [ ] 0.14.0: physischer Katalog und interaktive Leseansicht — Integration läuft
-- [ ] Weltbezogene Speicherung, exklusiver Lesezugriff und gemeinsame Auswahl mit SummerSync
-- [ ] Katalog im Spiel prüfen
+- [x] 0.14.0: physischer Katalog und zweisprachige interaktive Leseansicht
+- [x] Weltbezogene Speicherung, exklusiver Lesezugriff und gemeinsame Auswahl für SummerSync implementiert
+- [ ] Katalog im Einzelspieler und mit SummerSync prüfen, einschließlich Inventarkompatibilität
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
 - [ ] Zurückgestellt: beweglicher Originalkatalog in der Garage bei unverändertem Bestellsystem
