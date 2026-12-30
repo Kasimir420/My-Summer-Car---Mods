@@ -104,7 +104,10 @@ Checked items indicate implemented development features, not a released or fully
 - [x] 0.14.3 implements a fixed full-screen frame and complete two-sided page turns.
 - [x] 0.14.3 single-player playtest accepted the fixed frame and complete page turn.
 - [x] 0.14.4 applies the final visual polish with a 650 ms turn, fine paper edges and subtle shadows.
-- [ ] Final single-player acceptance of 0.14.4. Persistence, inventories and SummerSync playtests are pending.
+- [x] 0.14.4 accepted in single-player. Catalog Phase 3 is complete in single-player.
+- [ ] Additional persistence, inventory and SummerSync playtests.
+- [x] Phase 4 native mechanics examined offline.
+- [ ] Approve independent checkout selection, packaging and price binding.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
 - [ ] Deferred: movable original garage catalog, preserving vanilla ordering
@@ -226,7 +229,10 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] 0.14.3 implementiert einen festen Rahmen in der Vollbildansicht und vollständiges beidseitiges Umblättern.
 - [x] Fester Rahmen und vollständiges Umblättern mit 0.14.3 im Einzelspieler abgenommen.
 - [x] 0.14.4 ergänzt 650 ms Umblätterdauer, feine Papierkanten und dezente Schatten.
-- [ ] Abschließende Einzelspieler-Abnahme von 0.14.4. Spieltests für Speicherung, Inventare und SummerSync stehen aus.
+- [x] 0.14.4 im Einzelspieler abgenommen. Katalogphase 3 ist im Einzelspieler abgeschlossen.
+- [ ] Weitere Spieltests für Speicherung, Inventare und SummerSync.
+- [x] Native Mechaniken für Phase 4 offline untersucht.
+- [ ] Auswahl einzelner Rechnungen, Verpackung und Preisbindung freigeben.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
 - [ ] Zurückgestellt: beweglicher Originalkatalog in der Garage bei unverändertem Bestellsystem
