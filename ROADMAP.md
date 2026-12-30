@@ -107,7 +107,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] 0.14.4 accepted in single-player. Catalog Phase 3 is complete in single-player.
 - [ ] Additional persistence, inventory and SummerSync playtests.
 - [x] Phase 4 native mechanics examined offline.
-- [ ] Approve independent checkout selection, packaging and price binding.
+- [x] Independent checkout selection, DEV packaging and price binding approved.
+- [x] 0.15.0 implements the DEV ordering, payment and delivery chain.
+- [ ] Verify the complete chain in single-player, then in SummerSync.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
 - [ ] Deferred: movable original garage catalog, preserving vanilla ordering
@@ -232,7 +234,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] 0.14.4 im Einzelspieler abgenommen. Katalogphase 3 ist im Einzelspieler abgeschlossen.
 - [ ] Weitere Spieltests für Speicherung, Inventare und SummerSync.
 - [x] Native Mechaniken für Phase 4 offline untersucht.
-- [ ] Auswahl einzelner Rechnungen, Verpackung und Preisbindung freigeben.
+- [x] Einzelauswahl an der Kasse, DEV-Verpackung und Preisbindung freigegeben.
+- [x] 0.15.0 implementiert die Bestell-, Bezahl- und Lieferkette für den DEV-Artikel.
+- [ ] Die vollständige Kette im Einzelspieler und später mit SummerSync testen.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
 - [ ] Zurückgestellt: beweglicher Originalkatalog in der Garage bei unverändertem Bestellsystem

@@ -31,7 +31,7 @@ The first 0.14.0 in-game test stopped because the catalog was missing from the t
 
 ### Phase 4: ordering and delivery
 
-The native envelope, mailbox, delivery clock, Teimo phone call, checkout and package opening were inspected offline. Vanilla uses one active parts order, a separate computer order and boxes bound to existing products. Independent orders therefore need an explicit selection at checkout and a packaging decision. These decisions and price binding are awaiting approval. The Phase 4 order chain and live testing are pending.
+The native envelope, mailbox, delivery clock, Teimo phone call, checkout and package opening were inspected offline. Vanilla uses one active parts order, a separate computer order and boxes bound to existing products. The 0.15.0 development build adds the approved DEV test article, physical envelopes, parallel delivery, the Teimo call, separate payments selected at the native counter, and physical boxes that release their contents. The invoice is fixed when the envelope is created. The 73 planned products are still placeholders. The full single-player test and the SummerSync playtest are pending.
 
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
@@ -76,7 +76,7 @@ Der erste Ingame-Test mit 0.14.0 wurde abgebrochen, weil der Katalog auf dem Tis
 
 ### Phase 4: Bestellung und Lieferung
 
-Umschlag, Briefkasten, Vanilla-Lieferuhr, Teimos Anruf, Kasse und Kartonöffnung wurden offline untersucht. Vanilla hat je einen aktiven Auftrag für Ersatzteile und Computer. Die Kartons sind an vorhandene Produkte gebunden. Unabhängige Bestellungen benötigen daher eine Auswahl an der Kasse und eine Verpackungsentscheidung. Diese Entscheidungen und die Preisbindung warten auf Freigabe. Umsetzung und Spieltests der Bestellkette stehen aus.
+Umschlag, Briefkasten, Vanilla-Lieferuhr, Teimos Anruf, Kasse und Kartonöffnung wurden offline untersucht. Vanilla hat je einen aktiven Auftrag für Ersatzteile und Computer. Die Kartons sind an vorhandene Produkte gebunden. Der Entwicklungsbuild 0.15.0 ergänzt den freigegebenen DEV-Testartikel, physische Umschläge, parallele Lieferungen, Teimos Anruf, Einzelauswahl an der Originalkasse und physische Kartons zum Auspacken. Die Rechnung steht ab erfolgreicher Umschlagerstellung fest. Die 73 geplanten Produkte bleiben Platzhalter. Die vollständige Einzelspieler-Abnahme und SummerSync-Spieltests stehen aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
