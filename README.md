@@ -27,6 +27,8 @@ Build 0.13.0 makes the white double bed in the main bedroom usable through the o
 
 Development build 0.14.0 integrates the 1995 mail-order catalog. The physical catalog starts on the living-room table. Its reader offers 42 pages with 73 products across five categories in English and German. Selection, quantities and the total in Finnish marks are available to test. Catalog position and selection use the current world's MSCLoader save. SummerSync support coordinates reading access and shared choices through the host. Single-player and multiplayer playtests are pending. Ordering, payment and delivery are planned for Phase 4.
 
+The first 0.14.0 in-game test stopped because the catalog was missing from the table. The single-player catalog used the Wheel collision layer, which ignores the table's Parts layer in Unity. Hotfix 0.14.1 uses a layer that collides with the table and repairs matching misplaced saves while retaining product selections. The follow-up in-game test and the SummerSync playtest are pending.
+
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
 - Electrical infrastructure: sockets, extension reels, power strips, expandable fuse panels, meters, timers and backup power.
@@ -65,6 +67,8 @@ Im Spiel wurde bestätigt, dass die vollständig montierte Grubenabdeckung mit 0
 ### In Entwicklung: 0.14.0 — KOTI & KORJAAMO
 
 Entwicklungsbuild 0.14.0 integriert den Versandkatalog von 1995. Der physische Katalog liegt anfangs auf dem Wohnzimmertisch. Die Leseansicht enthält 42 Seiten mit 73 Artikeln in fünf Kategorien auf Englisch und Deutsch. Auswahl, Mengen und die Summe in Finnmark sind testbar. Position und Auswahl werden über MSCLoader in der jeweiligen Welt gespeichert. Die SummerSync-Anbindung koordiniert Lesezugriff und gemeinsame Auswahl über den Host. Einzelspieler- und Multiplayer-Spieltests stehen aus. Bestellungen, Bezahlung und Lieferungen sind für Phase 4 vorgesehen.
+
+Der erste Ingame-Test mit 0.14.0 wurde abgebrochen, weil der Katalog auf dem Tisch fehlte. Im Einzelspieler verwendete er den Kollisionslayer Wheel, der den Parts-Layer des Tisches in Unity ignoriert. Hotfix 0.14.1 verwendet einen Layer mit Tischkollision und korrigiert passende fehlerhafte Speicherpositionen unter Erhalt der Produktauswahl. Die erneute Ingame-Abnahme und der SummerSync-Spieltest stehen aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
