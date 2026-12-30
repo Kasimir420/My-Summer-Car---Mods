@@ -102,7 +102,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] 0.14.2 implements physical opening, closing and page turns, and resolves the shared ESC press.
 - [x] 0.14.2 single-player feedback confirms the tested catalog functions and the ESC fix.
 - [x] 0.14.3 implements a fixed full-screen frame and complete two-sided page turns.
-- [ ] Validate the full-screen visuals in-game. Persistence, inventories and SummerSync playtests are pending.
+- [x] 0.14.3 single-player playtest accepted the fixed frame and complete page turn.
+- [x] 0.14.4 applies the final visual polish with a 650 ms turn, fine paper edges and subtle shadows.
+- [ ] Final single-player acceptance of 0.14.4. Persistence, inventories and SummerSync playtests are pending.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
 - [ ] Deferred: movable original garage catalog, preserving vanilla ordering
@@ -222,7 +224,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] 0.14.2 implementiert Öffnen, Schließen und Umblättern am Modell und behebt den gemeinsamen ESC-Tastendruck.
 - [x] Einzelspieler-Feedback zu 0.14.2 bestätigt die getesteten Katalogfunktionen und den ESC-Hotfix.
 - [x] 0.14.3 implementiert einen festen Rahmen in der Vollbildansicht und vollständiges beidseitiges Umblättern.
-- [ ] Vollbilddarstellung im Spiel abnehmen. Spieltests für Speicherung, Inventare und SummerSync stehen aus.
+- [x] Fester Rahmen und vollständiges Umblättern mit 0.14.3 im Einzelspieler abgenommen.
+- [x] 0.14.4 ergänzt 650 ms Umblätterdauer, feine Papierkanten und dezente Schatten.
+- [ ] Abschließende Einzelspieler-Abnahme von 0.14.4. Spieltests für Speicherung, Inventare und SummerSync stehen aus.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
 - [ ] Zurückgestellt: beweglicher Originalkatalog in der Garage bei unverändertem Bestellsystem
