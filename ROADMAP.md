@@ -77,7 +77,8 @@ Checked items indicate implemented development features, not a released or fully
 ### Home and comfort
 
 - [x] Native sleep interaction added to the white double bed in 0.13.0
-- [ ] Verify the white bed in single-player and all white/blue combinations with SummerSync
+- [x] White bed confirmed in single-player with 0.13.0
+- [ ] Verify all white/blue bed combinations with SummerSync
 
 - [ ] Coffee machine, microwave, kettle, digital alarm clock and desk fan
 - [ ] Electric shutters, freezer, dishwasher and garage refrigerator
@@ -93,7 +94,14 @@ Checked items indicate implemented development features, not a released or fully
 
 ### Economy, maintenance and shared systems
 
-- [ ] Order catalog for home and workshop, purchases, deliveries and balanced prices in Finnish markka
+- [x] KOTI & KORJAAMO: physical 3D design and interactive browser prototype approved (73 planned products, five categories; design only)
+- [ ] 0.14.0: physical catalog and interactive reading view — integration underway
+- [ ] World-specific persistence, exclusive reading access and shared selection with SummerSync
+- [ ] In-game catalog validation
+- [ ] Ordering, payment, delivery and balanced prices in Finnish markka
+- [ ] Implement and add individual products; unfinished products remain placeholders during development
+- [ ] Deferred: movable original garage catalog, preserving vanilla ordering
+- [ ] Deferred: inventory-mod compatibility refinements for existing cable reels and switches
 - [ ] Shared dirt, dust, oil, cleaning and water supply simulation
 - [ ] Device wear, repairs, energy storage and assembly system
 - [ ] Consumables: cleaning fluid, degreaser, vacuum filters/bags, compressor and hydraulic oil, welding wire
@@ -184,7 +192,8 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 ### Haus und Wohnkomfort
 
 - [x] Native Schlafinteraktion am weißen Doppelbett in 0.13.0 umgesetzt
-- [ ] Weißes Bett im Einzelspieler und alle Kombinationen mit dem blauen Bett in SummerSync prüfen
+- [x] Weißes Bett mit 0.13.0 im Einzelspieler bestätigt
+- [ ] Alle Kombinationen mit dem blauen Bett in SummerSync prüfen
 
 - [ ] Kaffeemaschine, Mikrowelle, Wasserkocher, digitaler Wecker und Tischventilator
 - [ ] Elektrische Rollläden, Gefriertruhe, Geschirrspüler und Garagenkühlschrank
@@ -200,7 +209,14 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 
 ### Wirtschaft, Wartung und gemeinsame Systeme
 
-- [ ] Bestellkatalog für Haus und Werkstatt, Käufe, Lieferungen und ausgewogene Preise in Finnmark
+- [x] KOTI & KORJAAMO: physisches 3D-Design und interaktiver Browserprototyp abgenommen (73 geplante Produkte, fünf Kategorien; nur Design)
+- [ ] 0.14.0: physischer Katalog und interaktive Leseansicht — Integration läuft
+- [ ] Weltbezogene Speicherung, exklusiver Lesezugriff und gemeinsame Auswahl mit SummerSync
+- [ ] Katalog im Spiel prüfen
+- [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
+- [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
+- [ ] Zurückgestellt: beweglicher Originalkatalog in der Garage bei unverändertem Bestellsystem
+- [ ] Zurückgestellt: Inventar-Mod-Kompatibilität bestehender Kabelrollen und Schalter verbessern
 - [ ] Gemeinsame Schmutz-, Staub-, Öl-, Reinigungs- und Wassersimulation
 - [ ] Geräteverschleiß, Reparaturen, Energiespeicher und Montagesystem
 - [ ] Verbrauchsmaterial: Teilereiniger, Entfetter, Staubsaugerfilter/-beutel, Kompressor- und Hydrauliköl, Schweißdraht
