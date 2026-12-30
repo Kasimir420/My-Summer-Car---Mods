@@ -98,7 +98,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] 0.14.0: physical catalog and bilingual interactive reading view
 - [x] World-specific persistence, exclusive reading access and shared selection implemented for SummerSync
 - [x] 0.14.1: fix missing catalog reported in the first 0.14.0 playtest. Wheel ignored the table's Parts collision layer.
-- [ ] In-game catalog validation in single-player and SummerSync, including inventory compatibility
+- [x] 0.14.1 single-player confirmed table placement, closed model, pickup, drop, reader opening and navigation.
+- [x] 0.14.2 implements physical opening, closing and page turns, and resolves the shared ESC press.
+- [ ] Playtest 0.14.2 physical presentation and ESC handling, plus persistence, inventories and SummerSync.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
 - [ ] Deferred: movable original garage catalog, preserving vanilla ordering
@@ -214,7 +216,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] 0.14.0: physischer Katalog und zweisprachige interaktive Leseansicht
 - [x] Weltbezogene Speicherung, exklusiver Lesezugriff und gemeinsame Auswahl für SummerSync implementiert
 - [x] 0.14.1: fehlenden Katalog aus dem ersten Spieltest mit 0.14.0 korrigiert. Wheel ignorierte den Parts-Kollisionslayer des Tisches.
-- [ ] Katalog im Einzelspieler und mit SummerSync prüfen, einschließlich Inventarkompatibilität
+- [x] 0.14.1 im Einzelspieler bestätigt: Tischposition, geschlossenes Modell, Aufheben, Ablegen, Leseansicht und Blättern.
+- [x] 0.14.2 implementiert Öffnen, Schließen und Umblättern am Modell und behebt den gemeinsamen ESC-Tastendruck.
+- [ ] Physische Darstellung und ESC mit 0.14.2 im Spiel prüfen, ebenso Speicherung, Inventare und SummerSync.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
 - [ ] Zurückgestellt: beweglicher Originalkatalog in der Garage bei unverändertem Bestellsystem
