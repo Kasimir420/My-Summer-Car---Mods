@@ -110,11 +110,13 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Independent checkout selection, DEV packaging and price binding approved.
 - [x] 0.15.0 implements the DEV ordering, payment and delivery chain.
 - [x] 0.15.0 single-player confirmed DEV quantities, pricing and persistence. Pickup, equip and envelope placement were reported as blocked.
-- [x] 0.15.1 updates envelope placement and catalog interaction. Offline regressions cover all three paths.
+- [x] 0.15.1 single-player confirmed selection, pricing, saved choices and envelope creation. Pickup blocked the downstream delivery test.
+- [x] 0.15.2 uses native local envelope pickup and fixes the catalog to the living-room table. Legacy selections migrate.
+- [ ] Retest stationary reading and envelope pickup, drop, re-pick and posting in single-player. The remaining delivery chain and SummerSync playtests are pending.
 - [ ] Retest the hotfix and verify the full chain in single-player. SummerSync playtests are pending.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
-- [ ] Deferred: movable original garage catalog, preserving vanilla ordering
+- [ ] Deferred: update the original garage catalog while keeping it stationary and preserving vanilla ordering
 - [ ] Deferred: inventory-mod compatibility refinements for existing cable reels and switches
 - [ ] Shared dirt, dust, oil, cleaning and water supply simulation
 - [ ] Device wear, repairs, energy storage and assembly system
@@ -239,11 +241,13 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Einzelauswahl an der Kasse, DEV-Verpackung und Preisbindung freigegeben.
 - [x] 0.15.0 implementiert die Bestell-, Bezahl- und Lieferkette für den DEV-Artikel.
 - [x] Einzelspieler-Test mit 0.15.0 bestätigt DEV-Mengen, Preise und Speicherung. Aufnahme, Ausrüsten und Umschlagplatzierung schlugen im Test fehl.
-- [x] 0.15.1 korrigiert Umschlagplatzierung und Kataloginteraktion. Offline-Regressionsprüfungen decken alle drei Pfade ab.
+- [x] Im Einzelspieler mit 0.15.1 wurden Auswahl, Preise, Speicherung und Umschlagerstellung bestätigt. Die fehlerhafte Aufnahme blockierte den Test der Lieferkette.
+- [x] 0.15.2 bindet lokale Umschläge an die native Aufnahme und fixiert den Katalog auf dem Wohnzimmertisch. Alte Auswahlen werden übernommen.
+- [ ] Stationäres Lesen sowie Aufnehmen, Ablegen, erneutes Aufnehmen und Einwerfen im Einzelspieler erneut prüfen. Weitere Lieferkette und SummerSync-Spieltests stehen aus.
 - [ ] Hotfix und vollständige Kette im Einzelspieler testen. SummerSync-Spieltests stehen aus.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
-- [ ] Zurückgestellt: beweglicher Originalkatalog in der Garage bei unverändertem Bestellsystem
+- [ ] Zurückgestellt: stationären Originalkatalog in der Garage bei unverändertem Bestellsystem überarbeiten
 - [ ] Zurückgestellt: Inventar-Mod-Kompatibilität bestehender Kabelrollen und Schalter verbessern
 - [ ] Gemeinsame Schmutz-, Staub-, Öl-, Reinigungs- und Wassersimulation
 - [ ] Geräteverschleiß, Reparaturen, Energiespeicher und Montagesystem
