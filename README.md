@@ -37,7 +37,9 @@ The 0.15.1 single-player test confirmed product and quantity selection, prices, 
 
 Catalogs are stationary by design. KOTI & KORJAAMO stays on the living-room table, retaining reading, animation, selection and ordering. Old positions are discarded while saved selections are kept. A future revision of the original garage parts catalog will also keep it stationary and preserve vanilla ordering.
 
-In the 0.15.2 single-player test the catalog was invisible. The log confirmed creation at the table and successful selection migration. The installed first-person camera culls layer 2, which 0.15.2 assigned to the whole object. Hotfix 0.15.3 puts the model on the visible Default layer and leaves only the reading trigger on layer 2. Single-player and SummerSync acceptance remain pending.
+In the 0.15.2 single-player test the catalog was invisible. The log confirmed creation at the table and successful selection migration. The installed first-person camera culls layer 2, which 0.15.2 assigned to the whole object. Hotfix 0.15.3 puts the model on the visible Default layer and leaves only the reading trigger on layer 2. The 0.15.3 single-player test confirmed stationary reading and two separate envelopes through creation, pickup, drop, re-pick and posting.
+
+0.15.4 logs posting, arrival, native phone handoff, payment and parcel pickup. An optional Developer Options setting reports open-order status and remaining delivery time about every 30 real seconds. Vanilla delivery time uses scaled Unity time. Sleeping or setting the clock forward gives no additional delivery progress. The existing minimum of 25% gives a new order 1,250 scaled seconds. The delay of orders already in transit is preserved. Arrival, calls, payment and pickup still need single-player acceptance. SummerSync playtests are pending.
 
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
@@ -88,7 +90,9 @@ Der Einzelspieler-Test mit 0.15.1 bestätigte Artikel- und Mengenauswahl, Preise
 
 Kataloge sind grundsätzlich stationär. KOTI & KORJAAMO bleibt auf dem Wohnzimmertisch. Lesen, Animationen, Auswahl und Bestellen bleiben verfügbar. Frühere Positionen entfallen, gespeicherte Auswahlen bleiben erhalten. Auch der später geplante überarbeitete Ersatzteilkatalog bleibt fest in der Garage und behält das native Bestellsystem.
 
-Im Einzelspieler-Test mit 0.15.2 war der Katalog unsichtbar. Das Log bestätigte seine Erzeugung am Tisch und das Laden der alten Auswahl. Die installierte Ego-Kamera blendet Layer 2 aus, den 0.15.2 dem ganzen Objekt zugewiesen hatte. Hotfix 0.15.3 rendert das Modell auf dem sichtbaren Default-Layer. Nur der Lesecollider bleibt auf Layer 2. Die Abnahme im Einzelspieler und mit SummerSync steht aus.
+Im Einzelspieler-Test mit 0.15.2 war der Katalog unsichtbar. Das Log bestätigte seine Erzeugung am Tisch und das Laden der alten Auswahl. Die installierte Ego-Kamera blendet Layer 2 aus, den 0.15.2 dem ganzen Objekt zugewiesen hatte. Hotfix 0.15.3 rendert das Modell auf dem sichtbaren Default-Layer. Nur der Lesecollider bleibt auf Layer 2. Im Einzelspieler-Test mit 0.15.3 wurden der stationäre Katalog sowie Erstellung, Aufnahme, Ablegen, erneutes Aufnehmen und Einwerfen von zwei Umschlägen bestätigt.
+
+0.15.4 protokolliert Einwurf, Ankunft, Übergabe an das native Telefon, Zahlung und Abholung. Eine optionale Einstellung in den Entwickleroptionen meldet etwa alle 30 Echtzeitsekunden den offenen Bestellstatus und die Restlieferzeit. Die Vanilla-Lieferzeit verwendet skalierte Unity-Zeit. Schlafen und direktes Vorspulen schreiben keine zusätzliche Lieferzeit gut. Das bestehende Minimum von 25 % ergibt für neue Bestellungen 1.250 skalierte Sekunden. Laufende Bestellungen behalten ihre Restzeit. Ankunft, Anruf, Zahlung und Abholung sind im Einzelspieler noch zu prüfen. SummerSync-Spieltests stehen aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.

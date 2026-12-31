@@ -113,8 +113,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] 0.15.1 single-player confirmed selection, pricing, saved choices and envelope creation. Pickup blocked the downstream delivery test.
 - [x] 0.15.2 uses native local envelope pickup and fixes the catalog to the living-room table. Legacy selections migrate.
 - [x] In the 0.15.2 single-player test the catalog was invisible. 0.15.3 separates the visible model from the reading trigger on the culled layer.
-- [ ] Retest stationary reading and envelope pickup, drop, re-pick and posting in single-player. The remaining delivery chain and SummerSync playtests are pending.
-- [ ] Retest the hotfix and verify the full chain in single-player. SummerSync playtests are pending.
+- [x] 0.15.3 single-player confirmed stationary reading and two envelopes through pickup, drop, re-pick and posting.
+- [x] 0.15.4 adds opt-in delivery diagnostics and event logs on the vanilla delivery clock.
+- [ ] Verify arrival, phone handoff, payment and pickup in single-player, then test SummerSync.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
 - [ ] Deferred: update the original garage catalog while keeping it stationary and preserving vanilla ordering
@@ -245,8 +246,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Im Einzelspieler mit 0.15.1 wurden Auswahl, Preise, Speicherung und Umschlagerstellung bestätigt. Die fehlerhafte Aufnahme blockierte den Test der Lieferkette.
 - [x] 0.15.2 bindet lokale Umschläge an die native Aufnahme und fixiert den Katalog auf dem Wohnzimmertisch. Alte Auswahlen werden übernommen.
 - [x] Im Einzelspieler-Test mit 0.15.2 war der Katalog unsichtbar. 0.15.3 trennt das sichtbare Modell vom Lesecollider auf dem ausgeblendeten Layer.
-- [ ] Stationäres Lesen sowie Aufnehmen, Ablegen, erneutes Aufnehmen und Einwerfen im Einzelspieler erneut prüfen. Weitere Lieferkette und SummerSync-Spieltests stehen aus.
-- [ ] Hotfix und vollständige Kette im Einzelspieler testen. SummerSync-Spieltests stehen aus.
+- [x] 0.15.3 im Einzelspieler bestätigt: stationäres Lesen, Aufnehmen, Ablegen, erneutes Aufnehmen und Einwerfen zweier Umschläge.
+- [x] 0.15.4 ergänzt optionale Lieferdiagnose und Ablaufmeldungen auf Basis der Vanilla-Lieferuhr.
+- [ ] Ankunft, Telefonübergabe, Zahlung und Abholung im Einzelspieler prüfen, danach SummerSync testen.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
 - [ ] Zurückgestellt: stationären Originalkatalog in der Garage bei unverändertem Bestellsystem überarbeiten
