@@ -109,7 +109,9 @@ Checked items indicate implemented development features, not a released or fully
 - [x] Phase 4 native mechanics examined offline.
 - [x] Independent checkout selection, DEV packaging and price binding approved.
 - [x] 0.15.0 implements the DEV ordering, payment and delivery chain.
-- [ ] Verify the complete chain in single-player, then in SummerSync.
+- [x] 0.15.0 single-player confirmed DEV quantities, pricing and persistence. Pickup, equip and envelope placement were reported as blocked.
+- [x] 0.15.1 updates envelope placement and catalog interaction. Offline regressions cover all three paths.
+- [ ] Retest the hotfix and verify the full chain in single-player. SummerSync playtests are pending.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
 - [ ] Deferred: movable original garage catalog, preserving vanilla ordering
@@ -236,7 +238,9 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] Native Mechaniken für Phase 4 offline untersucht.
 - [x] Einzelauswahl an der Kasse, DEV-Verpackung und Preisbindung freigegeben.
 - [x] 0.15.0 implementiert die Bestell-, Bezahl- und Lieferkette für den DEV-Artikel.
-- [ ] Die vollständige Kette im Einzelspieler und später mit SummerSync testen.
+- [x] Einzelspieler-Test mit 0.15.0 bestätigt DEV-Mengen, Preise und Speicherung. Aufnahme, Ausrüsten und Umschlagplatzierung schlugen im Test fehl.
+- [x] 0.15.1 korrigiert Umschlagplatzierung und Kataloginteraktion. Offline-Regressionsprüfungen decken alle drei Pfade ab.
+- [ ] Hotfix und vollständige Kette im Einzelspieler testen. SummerSync-Spieltests stehen aus.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
 - [ ] Zurückgestellt: beweglicher Originalkatalog in der Garage bei unverändertem Bestellsystem
