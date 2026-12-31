@@ -112,6 +112,7 @@ Checked items indicate implemented development features, not a released or fully
 - [x] 0.15.0 single-player confirmed DEV quantities, pricing and persistence. Pickup, equip and envelope placement were reported as blocked.
 - [x] 0.15.1 single-player confirmed selection, pricing, saved choices and envelope creation. Pickup blocked the downstream delivery test.
 - [x] 0.15.2 uses native local envelope pickup and fixes the catalog to the living-room table. Legacy selections migrate.
+- [x] In the 0.15.2 single-player test the catalog was invisible. 0.15.3 separates the visible model from the reading trigger on the culled layer.
 - [ ] Retest stationary reading and envelope pickup, drop, re-pick and posting in single-player. The remaining delivery chain and SummerSync playtests are pending.
 - [ ] Retest the hotfix and verify the full chain in single-player. SummerSync playtests are pending.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
@@ -135,129 +136,130 @@ Checked items indicate implemented development features, not a released or fully
 
 ## Deutsch
 
-Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlichten oder vollständig validierten Funktionen. Offene Punkte sind geplant oder benötigen weitere Tests. Die Roadmap umfasst kurz- und langfristige Vorhaben. Preise und technische Details sind vorläufig.
+Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine verÃ¶ffentlichten oder vollstÃ¤ndig validierten Funktionen. Offene Punkte sind geplant oder benÃ¶tigen weitere Tests. Die Roadmap umfasst kurz- und langfristige Vorhaben. Preise und technische Details sind vorlÃ¤ufig.
 
 ### Garage und Grubenabdeckung
 
 - [x] Motorisierte Grubenabdeckung, farbige Stahllamellen, 4,5 Sekunden Bewegungszeit
 - [x] Montierbarer Schalter, vier 8-mm-Schrauben, manuelle Verkabelung und acht Clips
-- [x] Hausstrom, Sicherungskasten, Anzeigen und Geräusche; Schließen getestet
-- [x] Detaillierte Modelle für Schalter, Sicherungskasten und Kabel, wandnahe Führung und korrigierte Beschriftungen
-- [x] Neuer Regalplatz und zweistufiger Griff für die Kabelrolle, natives Tragen, Schalter-Montage per Linksklick und sichtbares Ausrüsten der Rolle
-- [x] Schalter-Montage und Rollengriff in 0.10.8 im Einzelspieler bestätigt
-- [x] Zweiter Schalter in der Grube gegenüber der Treppe mit eigener, manuell verlegbarer Kabelrolle
-- [x] Manuelle Notöffnung aus der Grube
-- [x] Austauschbare Kabelrollen, feste Zuleitung zur Grube und Hindernisprüfung im Fahrweg
+- [x] Hausstrom, Sicherungskasten, Anzeigen und GerÃ¤usche; SchlieÃŸen getestet
+- [x] Detaillierte Modelle fÃ¼r Schalter, Sicherungskasten und Kabel, wandnahe FÃ¼hrung und korrigierte Beschriftungen
+- [x] Neuer Regalplatz und zweistufiger Griff fÃ¼r die Kabelrolle, natives Tragen, Schalter-Montage per Linksklick und sichtbares AusrÃ¼sten der Rolle
+- [x] Schalter-Montage und Rollengriff in 0.10.8 im Einzelspieler bestÃ¤tigt
+- [x] Zweiter Schalter in der Grube gegenÃ¼ber der Treppe mit eigener, manuell verlegbarer Kabelrolle
+- [x] Manuelle NotÃ¶ffnung aus der Grube
+- [x] Austauschbare Kabelrollen, feste Zuleitung zur Grube und HindernisprÃ¼fung im Fahrweg
 - [x] Austauschbare Schalter, Verkabelung vor der Montage und lokaler Kopfschutz
-- [x] Grubenkollision und Duckstufen mit 0.11.2 im Einzelspieler bestätigt
-- [x] Stromunabhängige Notöffnung, ausgerichtete Kabelschellen und bündige Bodendurchführung in 0.11.3 umgesetzt
-- [x] EPC9-Migration mit Sicherungen außerhalb verwalteter Welten offline geprüft
-- [x] Tatsächliche Motorlaufzeit und vom Host vorgegebene Fahrzeit in 0.11.4 offline geprüft
-- [x] Sortierunabhängige EPC10-Datensätze und Migration offline geprüft
+- [x] Grubenkollision und Duckstufen mit 0.11.2 im Einzelspieler bestÃ¤tigt
+- [x] StromunabhÃ¤ngige NotÃ¶ffnung, ausgerichtete Kabelschellen und bÃ¼ndige BodendurchfÃ¼hrung in 0.11.3 umgesetzt
+- [x] EPC9-Migration mit Sicherungen auÃŸerhalb verwalteter Welten offline geprÃ¼ft
+- [x] TatsÃ¤chliche Motorlaufzeit und vom Host vorgegebene Fahrzeit in 0.11.4 offline geprÃ¼ft
+- [x] SortierunabhÃ¤ngige EPC10-DatensÃ¤tze und Migration offline geprÃ¼ft
 - [x] Englische und deutsche native Einstellungen, Aufstehen per Sprinttaste und korrigierte Kabelhalterungen implementiert
-- [x] Englische Standardsprache, deutsche Übersetzung und Kategorien mit 0.11.4 im Spiel bestätigt
-- [x] Überarbeitete Kabelgeometrie und acht getrennte Verlegeziele je Trasse mit 0.11.5 offline geprüft
-- [x] EPC10-Weltzuordnung sowie fertige Anlagen und Teilmontage in neu gestarteten Testprozessen geprüft
-- [x] Wellrohr, kleine Befestigungsschrauben und zusätzliche Schelle am Garagenschalter umgesetzt
-- [x] Garagenaufbau bei geschützten Montagedaten offline gegen 0.11.6 und 0.11.7 geprüft
+- [x] Englische Standardsprache, deutsche Ãœbersetzung und Kategorien mit 0.11.4 im Spiel bestÃ¤tigt
+- [x] Ãœberarbeitete Kabelgeometrie und acht getrennte Verlegeziele je Trasse mit 0.11.5 offline geprÃ¼ft
+- [x] EPC10-Weltzuordnung sowie fertige Anlagen und Teilmontage in neu gestarteten Testprozessen geprÃ¼ft
+- [x] Wellrohr, kleine Befestigungsschrauben und zusÃ¤tzliche Schelle am Garagenschalter umgesetzt
+- [x] Garagenaufbau bei geschÃ¼tzten Montagedaten offline gegen 0.11.6 und 0.11.7 geprÃ¼ft
 - [x] Dreiecksspitzen der Kabelschellen in den verwalteten Mesh-Puffern reproduziert und korrigiert
-- [x] Korrigierte Kabelgeometrie und -optik mit 0.11.8 im Spiel bestätigt
-- [x] Wandanschluss, rechte Kabelschelle und Distanz-Meshes mit 0.11.9 offline geprüft
-- [x] Versetzte Schalterbaugruppen, einfache Kabelgeometrie und weniger Renderer mit 0.11.10 offline geprüft
-- [x] Beide Schalterpositionen und verbesserte Performance mit 0.11.10 im Spiel bestätigt
-- [x] Verifizierte Weltzuordnung über Prozessneustarts und fehlgeschlagene atomare Schreibvorgänge mit 0.11.11 offline geprüft
-- [x] Einzelspieler-Weltkennung über MSCLoader, Altsicherung und wiederholte Prozessneustarts mit 0.11.12 offline geprüft
-- [x] Speicherung der vollständig montierten Grubenabdeckung mit 0.11.12 im Spiel bestätigt
-- [ ] Vollständigen Speicherzyklus und Neustart mit optionalen Save Manager 0.1.13-Profilen im Spiel prüfen
-- [ ] SummerSync in einer späteren Testphase im Spiel prüfen
-- [ ] Fahrzeugbelastung, Hinderniserkennung, Öffnungssicherheit und Speicherung prüfen
+- [x] Korrigierte Kabelgeometrie und -optik mit 0.11.8 im Spiel bestÃ¤tigt
+- [x] Wandanschluss, rechte Kabelschelle und Distanz-Meshes mit 0.11.9 offline geprÃ¼ft
+- [x] Versetzte Schalterbaugruppen, einfache Kabelgeometrie und weniger Renderer mit 0.11.10 offline geprÃ¼ft
+- [x] Beide Schalterpositionen und verbesserte Performance mit 0.11.10 im Spiel bestÃ¤tigt
+- [x] Verifizierte Weltzuordnung Ã¼ber Prozessneustarts und fehlgeschlagene atomare SchreibvorgÃ¤nge mit 0.11.11 offline geprÃ¼ft
+- [x] Einzelspieler-Weltkennung Ã¼ber MSCLoader, Altsicherung und wiederholte Prozessneustarts mit 0.11.12 offline geprÃ¼ft
+- [x] Speicherung der vollstÃ¤ndig montierten Grubenabdeckung mit 0.11.12 im Spiel bestÃ¤tigt
+- [ ] VollstÃ¤ndigen Speicherzyklus und Neustart mit optionalen Save Manager 0.1.13-Profilen im Spiel prÃ¼fen
+- [ ] SummerSync in einer spÃ¤teren Testphase im Spiel prÃ¼fen
+- [ ] Fahrzeugbelastung, Hinderniserkennung, Ã–ffnungssicherheit und Speicherung prÃ¼fen
 - [ ] Elektrisches Dachfenster
-- [ ] Elektrisches Garagentor, Werkstattbeleuchtung und Lüftung
+- [ ] Elektrisches Garagentor, Werkstattbeleuchtung und LÃ¼ftung
 
 ### Boot
 
-- [x] Zweiten Vorwärtsgang am nativen Schalthebel, Abschaltpfad und zweisprachige Einstellungen mit 0.12.0 offline geprüft
-- [x] Wahl des zweiten Gangs mit 0.12.0 im Spiel bestätigt
+- [x] Zweiten VorwÃ¤rtsgang am nativen Schalthebel, Abschaltpfad und zweisprachige Einstellungen mit 0.12.0 offline geprÃ¼ft
+- [x] Wahl des zweiten Gangs mit 0.12.0 im Spiel bestÃ¤tigt
 - [x] Neuladen der Aktionen beim Motorstart offline reproduziert und Schubanbindung mit 0.12.1 korrigiert
-- [x] Grundfunktion des Boots-Upgrades mit 0.12.1 im Spiel bestätigt
-- [x] Höheres Mindesttempo, Abwürgen bei Restfahrt und einstellbaren nativen Kraftstoffverbrauch mit 0.12.2 offline geprüft
-- [x] Boots-Upgrade mit 0.12.2 im Spiel bestätigt
+- [x] Grundfunktion des Boots-Upgrades mit 0.12.1 im Spiel bestÃ¤tigt
+- [x] HÃ¶heres Mindesttempo, AbwÃ¼rgen bei Restfahrt und einstellbaren nativen Kraftstoffverbrauch mit 0.12.2 offline geprÃ¼ft
+- [x] Boots-Upgrade mit 0.12.2 im Spiel bestÃ¤tigt
 
 ### Elektrische Infrastruktur
 
-- [x] Drei Sicherungsplätze, Statusanzeige und Host-Anbindung für gekaufte Teimo-Sicherungen
-- [ ] Teimo-Ersatz im Spiel und Kastenzustand mit SummerSync prüfen
+- [x] Drei SicherungsplÃ¤tze, Statusanzeige und Host-Anbindung fÃ¼r gekaufte Teimo-Sicherungen
+- [ ] Teimo-Ersatz im Spiel und Kastenzustand mit SummerSync prÃ¼fen
 
-- [ ] Gemeinsames Stromnetz, Verbrauch, Überlastung und Original-Sicherungen
+- [ ] Gemeinsames Stromnetz, Verbrauch, Ãœberlastung und Original-Sicherungen
 - [ ] Steckdosen, Kabeltrommeln, Steckdosenleisten und Sicherungskastenerweiterung
-- [ ] Notstromgenerator, Zeitschaltuhren und Verbrauchsmessgerät
-- [ ] Tragbarer Baustrahler mit getrennt wählbarem Akku- und R20-Batteriebetrieb; kein automatischer Wechsel
-- [ ] Herausnehmbarer Akku, Ladegerät und Ersatzakkus
-- [ ] Elektrische Bohrmaschine und zusätzliche montierbare Rauchmelder
+- [ ] Notstromgenerator, Zeitschaltuhren und VerbrauchsmessgerÃ¤t
+- [ ] Tragbarer Baustrahler mit getrennt wÃ¤hlbarem Akku- und R20-Batteriebetrieb; kein automatischer Wechsel
+- [ ] Herausnehmbarer Akku, LadegerÃ¤t und Ersatzakkus
+- [ ] Elektrische Bohrmaschine und zusÃ¤tzliche montierbare Rauchmelder
 
 ### Werkstatt und Druckluft
 
-- [ ] Kompressor mit Tank, Manometer, automatischer Nachfüllung und Stromverbrauch
-- [ ] Druckluftschlauchtrommel, Schlagschrauber, Reifenfüllgerät und Ausblaspistole
-- [ ] Individueller Reifendruck, Befüllen/Ablassen, Grip, Rollwiderstand, Verschleiß und Fleetari-Integration
-- [ ] Premium-Motorheber, drehbarer Motorständer und mobiler Werkzeugwagen
+- [ ] Kompressor mit Tank, Manometer, automatischer NachfÃ¼llung und Stromverbrauch
+- [ ] Druckluftschlauchtrommel, Schlagschrauber, ReifenfÃ¼llgerÃ¤t und Ausblaspistole
+- [ ] Individueller Reifendruck, BefÃ¼llen/Ablassen, Grip, Rollwiderstand, VerschleiÃŸ und Fleetari-Integration
+- [ ] Premium-Motorheber, drehbarer MotorstÃ¤nder und mobiler Werkzeugwagen
 - [ ] Teilewaschbecken mit Reinigungsmitteln und Pumpe; Werkstattsauger mit Filter und Beutel
-- [ ] Schraubstock und ausfahrbare verriegelbare Unterstellböcke
-- [ ] Langfristig: Hebebühne, Reifenmontiermaschine, Schweißgerät, Deckenkran und Motordiagnosestation
+- [ ] Schraubstock und ausfahrbare verriegelbare UnterstellbÃ¶cke
+- [ ] Langfristig: HebebÃ¼hne, Reifenmontiermaschine, SchweiÃŸgerÃ¤t, Deckenkran und Motordiagnosestation
 
 ### Haus und Wohnkomfort
 
-- [x] Native Schlafinteraktion am weißen Doppelbett in 0.13.0 umgesetzt
-- [x] Weißes Bett mit 0.13.0 im Einzelspieler bestätigt
-- [ ] Alle Kombinationen mit dem blauen Bett in SummerSync prüfen
+- [x] Native Schlafinteraktion am weiÃŸen Doppelbett in 0.13.0 umgesetzt
+- [x] WeiÃŸes Bett mit 0.13.0 im Einzelspieler bestÃ¤tigt
+- [ ] Alle Kombinationen mit dem blauen Bett in SummerSync prÃ¼fen
 
 - [ ] Kaffeemaschine, Mikrowelle, Wasserkocher, digitaler Wecker und Tischventilator
-- [ ] Elektrische Rollläden, Gefriertruhe, Geschirrspüler und Garagenkühlschrank
-- [ ] Anrufbeantworter für verpasste NPC-Anrufe
-- [ ] Langfristig analoge Überwachungskameras
+- [ ] Elektrische RolllÃ¤den, Gefriertruhe, GeschirrspÃ¼ler und GaragenkÃ¼hlschrank
+- [ ] Anrufbeantworter fÃ¼r verpasste NPC-Anrufe
+- [ ] Langfristig analoge Ãœberwachungskameras
 
-### Garten und Grundstück
+### Garten und GrundstÃ¼ck
 
-- [ ] Große Grillstation mit Original-Grillkohle
+- [ ] GroÃŸe Grillstation mit Original-Grillkohle
 - [ ] Hochdruckreiniger, Gartenschlauchtrommel, Wasserpumpe und Gartenregner
-- [ ] Einfahrtbeleuchtung, elektrisches Grundstückstor und Wetterstation
-- [ ] Gartenhaus-, Carport- und Gartenmöbel-Bausätze mit manueller Montage und Bohrmaschine
+- [ ] Einfahrtbeleuchtung, elektrisches GrundstÃ¼ckstor und Wetterstation
+- [ ] Gartenhaus-, Carport- und GartenmÃ¶bel-BausÃ¤tze mit manueller Montage und Bohrmaschine
 
 ### Wirtschaft, Wartung und gemeinsame Systeme
 
-- [x] KOTI & KORJAAMO: physisches 3D-Design und interaktiver Browserprototyp abgenommen (73 geplante Produkte, fünf Kategorien; nur Design)
+- [x] KOTI & KORJAAMO: physisches 3D-Design und interaktiver Browserprototyp abgenommen (73 geplante Produkte, fÃ¼nf Kategorien; nur Design)
 - [x] 0.14.0: physischer Katalog und zweisprachige interaktive Leseansicht
-- [x] Weltbezogene Speicherung, exklusiver Lesezugriff und gemeinsame Auswahl für SummerSync implementiert
+- [x] Weltbezogene Speicherung, exklusiver Lesezugriff und gemeinsame Auswahl fÃ¼r SummerSync implementiert
 - [x] 0.14.1: fehlenden Katalog aus dem ersten Spieltest mit 0.14.0 korrigiert. Wheel ignorierte den Parts-Kollisionslayer des Tisches.
-- [x] 0.14.1 im Einzelspieler bestätigt: Tischposition, geschlossenes Modell, Aufheben, Ablegen, Leseansicht und Blättern.
-- [x] 0.14.2 implementiert Öffnen, Schließen und Umblättern am Modell und behebt den gemeinsamen ESC-Tastendruck.
-- [x] Einzelspieler-Feedback zu 0.14.2 bestätigt die getesteten Katalogfunktionen und den ESC-Hotfix.
-- [x] 0.14.3 implementiert einen festen Rahmen in der Vollbildansicht und vollständiges beidseitiges Umblättern.
-- [x] Fester Rahmen und vollständiges Umblättern mit 0.14.3 im Einzelspieler abgenommen.
-- [x] 0.14.4 ergänzt 650 ms Umblätterdauer, feine Papierkanten und dezente Schatten.
+- [x] 0.14.1 im Einzelspieler bestÃ¤tigt: Tischposition, geschlossenes Modell, Aufheben, Ablegen, Leseansicht und BlÃ¤ttern.
+- [x] 0.14.2 implementiert Ã–ffnen, SchlieÃŸen und UmblÃ¤ttern am Modell und behebt den gemeinsamen ESC-Tastendruck.
+- [x] Einzelspieler-Feedback zu 0.14.2 bestÃ¤tigt die getesteten Katalogfunktionen und den ESC-Hotfix.
+- [x] 0.14.3 implementiert einen festen Rahmen in der Vollbildansicht und vollstÃ¤ndiges beidseitiges UmblÃ¤ttern.
+- [x] Fester Rahmen und vollstÃ¤ndiges UmblÃ¤ttern mit 0.14.3 im Einzelspieler abgenommen.
+- [x] 0.14.4 ergÃ¤nzt 650 ms UmblÃ¤tterdauer, feine Papierkanten und dezente Schatten.
 - [x] 0.14.4 im Einzelspieler abgenommen. Katalogphase 3 ist im Einzelspieler abgeschlossen.
-- [ ] Weitere Spieltests für Speicherung, Inventare und SummerSync.
-- [x] Native Mechaniken für Phase 4 offline untersucht.
+- [ ] Weitere Spieltests fÃ¼r Speicherung, Inventare und SummerSync.
+- [x] Native Mechaniken fÃ¼r Phase 4 offline untersucht.
 - [x] Einzelauswahl an der Kasse, DEV-Verpackung und Preisbindung freigegeben.
-- [x] 0.15.0 implementiert die Bestell-, Bezahl- und Lieferkette für den DEV-Artikel.
-- [x] Einzelspieler-Test mit 0.15.0 bestätigt DEV-Mengen, Preise und Speicherung. Aufnahme, Ausrüsten und Umschlagplatzierung schlugen im Test fehl.
-- [x] Im Einzelspieler mit 0.15.1 wurden Auswahl, Preise, Speicherung und Umschlagerstellung bestätigt. Die fehlerhafte Aufnahme blockierte den Test der Lieferkette.
-- [x] 0.15.2 bindet lokale Umschläge an die native Aufnahme und fixiert den Katalog auf dem Wohnzimmertisch. Alte Auswahlen werden übernommen.
-- [ ] Stationäres Lesen sowie Aufnehmen, Ablegen, erneutes Aufnehmen und Einwerfen im Einzelspieler erneut prüfen. Weitere Lieferkette und SummerSync-Spieltests stehen aus.
-- [ ] Hotfix und vollständige Kette im Einzelspieler testen. SummerSync-Spieltests stehen aus.
+- [x] 0.15.0 implementiert die Bestell-, Bezahl- und Lieferkette fÃ¼r den DEV-Artikel.
+- [x] Einzelspieler-Test mit 0.15.0 bestÃ¤tigt DEV-Mengen, Preise und Speicherung. Aufnahme, AusrÃ¼sten und Umschlagplatzierung schlugen im Test fehl.
+- [x] Im Einzelspieler mit 0.15.1 wurden Auswahl, Preise, Speicherung und Umschlagerstellung bestÃ¤tigt. Die fehlerhafte Aufnahme blockierte den Test der Lieferkette.
+- [x] 0.15.2 bindet lokale UmschlÃ¤ge an die native Aufnahme und fixiert den Katalog auf dem Wohnzimmertisch. Alte Auswahlen werden Ã¼bernommen.
+- [x] Im Einzelspieler-Test mit 0.15.2 war der Katalog unsichtbar. 0.15.3 trennt das sichtbare Modell vom Lesecollider auf dem ausgeblendeten Layer.
+- [ ] StationÃ¤res Lesen sowie Aufnehmen, Ablegen, erneutes Aufnehmen und Einwerfen im Einzelspieler erneut prÃ¼fen. Weitere Lieferkette und SummerSync-Spieltests stehen aus.
+- [ ] Hotfix und vollstÃ¤ndige Kette im Einzelspieler testen. SummerSync-Spieltests stehen aus.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
-- [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
-- [ ] Zurückgestellt: stationären Originalkatalog in der Garage bei unverändertem Bestellsystem überarbeiten
-- [ ] Zurückgestellt: Inventar-Mod-Kompatibilität bestehender Kabelrollen und Schalter verbessern
-- [ ] Gemeinsame Schmutz-, Staub-, Öl-, Reinigungs- und Wassersimulation
-- [ ] Geräteverschleiß, Reparaturen, Energiespeicher und Montagesystem
-- [ ] Verbrauchsmaterial: Teilereiniger, Entfetter, Staubsaugerfilter/-beutel, Kompressor- und Hydrauliköl, Schweißdraht
-- [ ] Ersatzteile: Leuchtstoffröhren, Motoren, Lüftermotoren, Schalter, Leitungen, Generator-Zündkerzen/-filter, Druckluftschläuche, Bohrer und Montagematerial
-- [ ] Originalgegenstände und Mechaniken vor Umsetzung prüfen; keine doppelten Wagenheber, Feuerlöscher oder unnötigen Schraubenschalen; Garagenheizung zurückgestellt
+- [ ] Einzelne Produkte entwickeln und ergÃ¤nzen; unfertige Produkte bleiben wÃ¤hrend der Entwicklung Platzhalter
+- [ ] ZurÃ¼ckgestellt: stationÃ¤ren Originalkatalog in der Garage bei unverÃ¤ndertem Bestellsystem Ã¼berarbeiten
+- [ ] ZurÃ¼ckgestellt: Inventar-Mod-KompatibilitÃ¤t bestehender Kabelrollen und Schalter verbessern
+- [ ] Gemeinsame Schmutz-, Staub-, Ã–l-, Reinigungs- und Wassersimulation
+- [ ] GerÃ¤teverschleiÃŸ, Reparaturen, Energiespeicher und Montagesystem
+- [ ] Verbrauchsmaterial: Teilereiniger, Entfetter, Staubsaugerfilter/-beutel, Kompressor- und HydraulikÃ¶l, SchweiÃŸdraht
+- [ ] Ersatzteile: LeuchtstoffrÃ¶hren, Motoren, LÃ¼ftermotoren, Schalter, Leitungen, Generator-ZÃ¼ndkerzen/-filter, DruckluftschlÃ¤uche, Bohrer und Montagematerial
+- [ ] OriginalgegenstÃ¤nde und Mechaniken vor Umsetzung prÃ¼fen; keine doppelten Wagenheber, FeuerlÃ¶scher oder unnÃ¶tigen Schraubenschalen; Garagenheizung zurÃ¼ckgestellt
 
-### Kompatibilität und Release
+### KompatibilitÃ¤t und Release
 
-- [ ] Sichere Einzelspieler-Speicherung und Migration ohne Änderung fremder Spielstanddaten prüfen
-- [x] SummerSync-Anbindung für hostautoritative Montage, Strom, Bewegung, Besitz, Griffzustand und späteren Beitritt
-- [ ] SummerSync mit identischen Builds im Spiel prüfen
-- [ ] Regressionstests, Performance, Installationsanleitung und erster öffentlicher Release
+- [ ] Sichere Einzelspieler-Speicherung und Migration ohne Ã„nderung fremder Spielstanddaten prÃ¼fen
+- [x] SummerSync-Anbindung fÃ¼r hostautoritative Montage, Strom, Bewegung, Besitz, Griffzustand und spÃ¤teren Beitritt
+- [ ] SummerSync mit identischen Builds im Spiel prÃ¼fen
+- [ ] Regressionstests, Performance, Installationsanleitung und erster Ã¶ffentlicher Release

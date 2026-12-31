@@ -37,6 +37,8 @@ The 0.15.1 single-player test confirmed product and quantity selection, prices, 
 
 Catalogs are stationary by design. KOTI & KORJAAMO stays on the living-room table, retaining reading, animation, selection and ordering. Old positions are discarded while saved selections are kept. A future revision of the original garage parts catalog will also keep it stationary and preserve vanilla ordering.
 
+In the 0.15.2 single-player test the catalog was invisible. The log confirmed creation at the table and successful selection migration. The installed first-person camera culls layer 2, which 0.15.2 assigned to the whole object. Hotfix 0.15.3 puts the model on the visible Default layer and leaves only the reading trigger on layer 2. Single-player and SummerSync acceptance remain pending.
+
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
 - Electrical infrastructure: sockets, extension reels, power strips, expandable fuse panels, meters, timers and backup power.
@@ -85,6 +87,8 @@ Umschlag, Briefkasten, Vanilla-Lieferuhr, Teimos Anruf, Kasse und Kartonöffnung
 Der Einzelspieler-Test mit 0.15.1 bestätigte Artikel- und Mengenauswahl, Preise, gespeicherte Auswahlen und die physische Umschlagerstellung. Der Umschlag ließ sich nicht aufnehmen und sein Interaktionsname erschien nur kurz. Das installierte Spiel kennzeichnet Vanilla-Umschläge als PART auf Layer 19. Hotfix 0.15.2 verwendet lokal diesen nativen Aufnahmepfad. Gäste benötigen weiterhin die Freigabe des Hosts. Für das kurze Aufblenden fehlt ein Lognachweis der genauen Ursache. Die erneute Prüfung von Aufnahme, Einwurf und weiterer Lieferkette sowie SummerSync-Spieltests stehen aus.
 
 Kataloge sind grundsätzlich stationär. KOTI & KORJAAMO bleibt auf dem Wohnzimmertisch. Lesen, Animationen, Auswahl und Bestellen bleiben verfügbar. Frühere Positionen entfallen, gespeicherte Auswahlen bleiben erhalten. Auch der später geplante überarbeitete Ersatzteilkatalog bleibt fest in der Garage und behält das native Bestellsystem.
+
+Im Einzelspieler-Test mit 0.15.2 war der Katalog unsichtbar. Das Log bestätigte seine Erzeugung am Tisch und das Laden der alten Auswahl. Die installierte Ego-Kamera blendet Layer 2 aus, den 0.15.2 dem ganzen Objekt zugewiesen hatte. Hotfix 0.15.3 rendert das Modell auf dem sichtbaren Default-Layer. Nur der Lesecollider bleibt auf Layer 2. Die Abnahme im Einzelspieler und mit SummerSync steht aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
