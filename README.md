@@ -43,6 +43,8 @@ In the 0.15.2 single-player test the catalog was invisible. The log confirmed cr
 
 0.15.5 adds an opt-in DEV fast-delivery setting for newly posted catalog orders. It uses exactly 120 scaled seconds and the usual delivery, phone, payment and pickup flow. Existing orders and vanilla parts orders are unaffected. In-game verification is pending.
 
+In the 0.15.5 single-player test both DEV orders arrived. The log shows two debits at 110 and 135 mk, even though the physical price display did not follow selection and no call was heard. 0.15.6 shows the selected total at the original checkout and confirms notification only when the native order receiver reaches its ringing or answer path. It adds a workshop-style mod icon and optional measurements for mod setup and catalog scene loading. The cause of the reported menu stalls still requires frame timing. Single-player and SummerSync acceptance are pending.
+
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
 - Electrical infrastructure: sockets, extension reels, power strips, expandable fuse panels, meters, timers and backup power.
@@ -97,6 +99,8 @@ Im Einzelspieler-Test mit 0.15.2 war der Katalog unsichtbar. Das Log bestätigte
 0.15.4 protokolliert Einwurf, Ankunft, Übergabe an das native Telefon, Zahlung und Abholung. Eine optionale Einstellung in den Entwickleroptionen meldet etwa alle 30 Echtzeitsekunden den offenen Bestellstatus und die Restlieferzeit. Die Vanilla-Lieferzeit verwendet skalierte Unity-Zeit. Schlafen und direktes Vorspulen schreiben keine zusätzliche Lieferzeit gut. Das bestehende Minimum von 25 % ergibt für neue Bestellungen 1.250 skalierte Sekunden. Laufende Bestellungen behalten ihre Restzeit. Ankunft, Anruf, Zahlung und Abholung sind im Einzelspieler noch zu prüfen. SummerSync-Spieltests stehen aus.
 
 0.15.5 ergänzt die optionale DEV-Schnelllieferung für neu eingeworfene Katalogbestellungen. Sie dauert genau 120 skalierte Sekunden und folgt dem regulären Liefer-, Telefon-, Zahlungs- und Abholablauf. Laufende Bestellungen und Vanilla-Ersatzteilbestellungen bleiben unverändert. Der Ingame-Test steht aus.
+
+Im Einzelspieler-Test mit 0.15.5 kamen beide DEV-Bestellungen an. Das Log zeigt Zahlungen von 110 und 135 mk. Die physische Preisanzeige folgte der Auswahl nicht, und der Nutzer hörte keinen Anruf. 0.15.6 zeigt den gewählten Gesamtbetrag an der Originalkasse und bestätigt die Benachrichtigung erst beim nativen Klingel- oder Antwortablauf. Dazu kommen ein Werkstatt-Mod-Icon und optionale Messungen für ModSetup und Katalog-Szenenstart. Die Ursache der gemeldeten Menü-Standbilder benötigt noch Frame-Messdaten. Einzelspieler- und SummerSync-Abnahme stehen aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.

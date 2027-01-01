@@ -116,6 +116,7 @@ Checked items indicate implemented development features, not a released or fully
 - [x] 0.15.3 single-player confirmed stationary reading and two envelopes through pickup, drop, re-pick and posting.
 - [x] 0.15.4 adds opt-in delivery diagnostics and event logs on the vanilla delivery clock.
 - [x] 0.15.5 adds optional 120-second DEV delivery for newly posted catalog orders. In-game verification is pending.
+- [x] 0.15.6 confirms native order ringing, mirrors the chosen invoice at the original checkout, and adds a custom icon and startup probes. Verify ringing, checkout and startup in-game.
 - [ ] Verify arrival, phone handoff, payment and pickup in single-player, then test SummerSync.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
@@ -250,6 +251,7 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] 0.15.3 im Einzelspieler bestätigt: stationäres Lesen, Aufnehmen, Ablegen, erneutes Aufnehmen und Einwerfen zweier Umschläge.
 - [x] 0.15.4 ergänzt optionale Lieferdiagnose und Ablaufmeldungen auf Basis der Vanilla-Lieferuhr.
 - [x] 0.15.5 ergänzt optionale DEV-Schnelllieferung mit 120 skalierten Sekunden für neu eingeworfene Katalogbestellungen. Der Ingame-Test steht aus.
+- [x] 0.15.6 bestätigt natives Klingeln, zeigt die gewählte Rechnung an der Originalkasse und ergänzt Mod-Icon und Ladezeitmessungen. Telefon, Kasse und Start im Spiel prüfen.
 - [ ] Ankunft, Telefonübergabe, Zahlung und Abholung im Einzelspieler prüfen, danach SummerSync testen.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
