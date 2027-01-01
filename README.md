@@ -49,6 +49,8 @@ The 0.15.6 test logged a native order ring for order 5 and saved orders 7 and 8 
 
 In the fresh 0.15.7 single-player test both DEV orders arrived and were paid directly on their order slips. No ring was heard before checkout, within the possible native 60-to-240-second call delay. 0.15.8 owns its request independently of Vanilla OrderReady and feeds it into the original PlayMaker schedule. It confirms notification via the original ring sound result and cancels outstanding requests for fully paid groups. Normal shop checkout and mail-order slips keep their native roles. In-game and SummerSync acceptance are pending.
 
+0.15.9 shortens delivery for newly posted DEV orders to 20 scaled seconds. The same optional setting caps the native wait for a private KOTI call at five scaled seconds while the request is exclusively KOTI. The original phone schedule checks and audio confirmation still apply. In-game and SummerSync acceptance are pending.
+
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
 - Electrical infrastructure: sockets, extension reels, power strips, expandable fuse panels, meters, timers and backup power.
@@ -109,6 +111,8 @@ Im Einzelspieler-Test mit 0.15.5 kamen beide DEV-Bestellungen an. Das Log zeigt 
 Der Test mit 0.15.6 protokollierte natives Klingeln für Bestellung 5 und speicherte Bestellung 7 und 8 mit offener Benachrichtigung. Ab 0.15.7 umfasst jede Telefonanfrage eine feste Gruppe von Bestell-IDs. Später eintreffende Bestellungen warten auf einen eigenen Anruf. Nach Ablauf der Frist bleiben native Telefonsignale unangetastet und Wiederholungen sind begrenzt. Offene Anrufe werden beim Laden erneut vorgemerkt. Die ModSetup-Zeit erscheint direkt bei der Registrierung vor dem Laden der Einstellungen. Menü-Standbilder, der neue Telefonablauf und SummerSync sind noch im Spiel zu prüfen.
 
 Im frischen Einzelspieler-Test mit 0.15.7 kamen beide DEV-Bestellungen an und wurden direkt am Bestellzettel bezahlt. Vor der Zahlung war kein Klingeln hörbar. Das mögliche native Wartefenster von 60 bis 240 Sekunden war noch nicht ausgereizt. 0.15.8 gibt eine eigene Anfrage an den originalen PlayMaker-Zeitplan weiter und bestätigt den Anruf anhand des Ergebnisses des originalen Klingeltons. Offene Anfragen für vollständig bezahlte Gruppen werden verworfen. Ladenkasse und Bestellzettel behalten ihre Vanilla-Funktionen. Ingame- und SummerSync-Abnahme stehen aus.
+
+0.15.9 verkürzt die Lieferdauer neu eingeworfener DEV-Bestellungen auf 20 skalierte Sekunden. Dieselbe optionale Einstellung begrenzt die native Wartephase für reine KOTI-Anfragen auf fünf skalierte Sekunden. Die nativen Zeitplanprüfungen und die Bestätigung durch den Klingelton bleiben wirksam. Ingame- und SummerSync-Abnahme stehen aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
