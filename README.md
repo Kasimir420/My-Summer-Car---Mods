@@ -51,6 +51,8 @@ In the fresh 0.15.7 single-player test both DEV orders arrived and were paid dir
 
 0.15.9 shortens delivery for newly posted DEV orders to 20 scaled seconds. The same optional setting caps the native wait for a private KOTI call at five scaled seconds while the request is exclusively KOTI. The original phone schedule checks and audio confirmation still apply. In-game and SummerSync acceptance are pending.
 
+The 0.15.9 playtest confirmed 20-second deliveries, direct payment and package opening. The log showed that the order phone binding was unavailable, and parcel pickup was unreliable. 0.15.10 adds a Developer Options button for one isolated native Teimo call in a solo test world. It leaves order notification logic in place and gives loose parcels the same pickup classification as Vanilla. Both changes still need in-game verification.
+
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
 - Electrical infrastructure: sockets, extension reels, power strips, expandable fuse panels, meters, timers and backup power.
@@ -113,6 +115,8 @@ Der Test mit 0.15.6 protokollierte natives Klingeln für Bestellung 5 und speich
 Im frischen Einzelspieler-Test mit 0.15.7 kamen beide DEV-Bestellungen an und wurden direkt am Bestellzettel bezahlt. Vor der Zahlung war kein Klingeln hörbar. Das mögliche native Wartefenster von 60 bis 240 Sekunden war noch nicht ausgereizt. 0.15.8 gibt eine eigene Anfrage an den originalen PlayMaker-Zeitplan weiter und bestätigt den Anruf anhand des Ergebnisses des originalen Klingeltons. Offene Anfragen für vollständig bezahlte Gruppen werden verworfen. Ladenkasse und Bestellzettel behalten ihre Vanilla-Funktionen. Ingame- und SummerSync-Abnahme stehen aus.
 
 0.15.9 verkürzt die Lieferdauer neu eingeworfener DEV-Bestellungen auf 20 skalierte Sekunden. Dieselbe optionale Einstellung begrenzt die native Wartephase für reine KOTI-Anfragen auf fünf skalierte Sekunden. Die nativen Zeitplanprüfungen und die Bestätigung durch den Klingelton bleiben wirksam. Ingame- und SummerSync-Abnahme stehen aus.
+
+Der Spieltest von 0.15.9 bestätigte Lieferungen nach 20 Sekunden, Direktzahlung und Paketöffnung. Das Log zeigte ein fehlgeschlagenes Telefon-Binding, und die Paketaufnahme war unzuverlässig. 0.15.10 ergänzt einen Entwicklerbutton für einen isolierten nativen Teimo-Anruf in einer Einzelspieler-Testwelt. Die Bestellbenachrichtigung bleibt unverändert. Lose Pakete verwenden die Vanilla-Aufnahmeklassifikation. Beide Änderungen sind noch im Spiel zu prüfen.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
