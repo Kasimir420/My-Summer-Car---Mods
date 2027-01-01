@@ -47,6 +47,8 @@ In the 0.15.5 single-player test both DEV orders arrived. The log shows two debi
 
 The 0.15.6 test logged a native order ring for order 5 and saved orders 7 and 8 with notification still pending. In 0.15.7 each phone request holds a fixed group of order IDs. Later arrivals wait for a separate call. Requests time out without changing native phone flags and retries are bounded. Open notifications are queued again on load. ModSetup timing is now logged at registration, before settings load. Menu frame stalls, the updated phone flow and SummerSync still need in-game verification.
 
+In the fresh 0.15.7 single-player test both DEV orders arrived and were paid directly on their order slips. No ring was heard before checkout, within the possible native 60-to-240-second call delay. 0.15.8 owns its request independently of Vanilla OrderReady and feeds it into the original PlayMaker schedule. It confirms notification via the original ring sound result and cancels outstanding requests for fully paid groups. Normal shop checkout and mail-order slips keep their native roles. In-game and SummerSync acceptance are pending.
+
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
 - Electrical infrastructure: sockets, extension reels, power strips, expandable fuse panels, meters, timers and backup power.
@@ -105,6 +107,8 @@ Im Einzelspieler-Test mit 0.15.2 war der Katalog unsichtbar. Das Log bestätigte
 Im Einzelspieler-Test mit 0.15.5 kamen beide DEV-Bestellungen an. Das Log zeigt Zahlungen von 110 und 135 mk. Die physische Preisanzeige folgte der Auswahl nicht, und der Nutzer hörte keinen Anruf. 0.15.6 zeigt den gewählten Gesamtbetrag an der Originalkasse und bestätigt die Benachrichtigung erst beim nativen Klingel- oder Antwortablauf. Dazu kommen ein Werkstatt-Mod-Icon und optionale Messungen für ModSetup und Katalog-Szenenstart. Die Ursache der gemeldeten Menü-Standbilder benötigt noch Frame-Messdaten. Einzelspieler- und SummerSync-Abnahme stehen aus.
 
 Der Test mit 0.15.6 protokollierte natives Klingeln für Bestellung 5 und speicherte Bestellung 7 und 8 mit offener Benachrichtigung. Ab 0.15.7 umfasst jede Telefonanfrage eine feste Gruppe von Bestell-IDs. Später eintreffende Bestellungen warten auf einen eigenen Anruf. Nach Ablauf der Frist bleiben native Telefonsignale unangetastet und Wiederholungen sind begrenzt. Offene Anrufe werden beim Laden erneut vorgemerkt. Die ModSetup-Zeit erscheint direkt bei der Registrierung vor dem Laden der Einstellungen. Menü-Standbilder, der neue Telefonablauf und SummerSync sind noch im Spiel zu prüfen.
+
+Im frischen Einzelspieler-Test mit 0.15.7 kamen beide DEV-Bestellungen an und wurden direkt am Bestellzettel bezahlt. Vor der Zahlung war kein Klingeln hörbar. Das mögliche native Wartefenster von 60 bis 240 Sekunden war noch nicht ausgereizt. 0.15.8 gibt eine eigene Anfrage an den originalen PlayMaker-Zeitplan weiter und bestätigt den Anruf anhand des Ergebnisses des originalen Klingeltons. Offene Anfragen für vollständig bezahlte Gruppen werden verworfen. Ladenkasse und Bestellzettel behalten ihre Vanilla-Funktionen. Ingame- und SummerSync-Abnahme stehen aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.

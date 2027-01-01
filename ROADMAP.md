@@ -118,6 +118,7 @@ Checked items indicate implemented development features, not a released or fully
 - [x] 0.15.5 adds optional 120-second DEV delivery for newly posted catalog orders. In-game verification is pending.
 - [x] 0.15.6 confirms native order ringing, mirrors the chosen invoice at the original checkout, and adds a custom icon and startup probes. Verify ringing, checkout and startup in-game.
 - [x] 0.15.7 groups native calls by submitted order IDs, bounds retries, restores pending notifications and logs startup timing before settings load. In-game verification is pending.
+- [x] 0.15.8 isolates native order requests, acknowledges the original ring sound and cancels the request for paid groups. Fresh-world delivery, notification and SummerSync tests remain pending.
 - [ ] Verify arrival, phone handoff, payment and pickup in single-player, then test SummerSync.
 - [ ] Ordering, payment, delivery and balanced prices in Finnish markka
 - [ ] Implement and add individual products; unfinished products remain placeholders during development
@@ -254,6 +255,7 @@ Abgehakte Punkte sind implementierte Entwicklungsfunktionen, keine veröffentlic
 - [x] 0.15.5 ergänzt optionale DEV-Schnelllieferung mit 120 skalierten Sekunden für neu eingeworfene Katalogbestellungen. Der Ingame-Test steht aus.
 - [x] 0.15.6 bestätigt natives Klingeln, zeigt die gewählte Rechnung an der Originalkasse und ergänzt Mod-Icon und Ladezeitmessungen. Telefon, Kasse und Start im Spiel prüfen.
 - [x] 0.15.7 gruppiert native Anrufe nach angefragten Bestell-IDs, begrenzt Wiederholungen, merkt offene Anrufe erneut vor und protokolliert die Startzeit vor dem Laden der Einstellungen. Ingame-Abnahme steht aus.
+- [x] 0.15.8 trennt Bestellanfragen vom Vanilla-Flag, bestätigt den originalen Klingelton und verwirft Anfragen bezahlter Gruppen. Liefer-, Anruf- und SummerSync-Tests mit dem neuen Build stehen aus.
 - [ ] Ankunft, Telefonübergabe, Zahlung und Abholung im Einzelspieler prüfen, danach SummerSync testen.
 - [ ] Bestellungen, Bezahlung, Lieferungen und ausgewogene Preise in Finnmark
 - [ ] Einzelne Produkte entwickeln und ergänzen; unfertige Produkte bleiben während der Entwicklung Platzhalter
