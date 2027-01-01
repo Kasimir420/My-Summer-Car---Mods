@@ -4,20 +4,20 @@
 
 ## English
 
-**MSC-QOL-DEV 2.0.3** is the current development build of MSC Quality of Life for My Summer Car and MSCLoader. Its current feature stands the player up when they press their configured sprint control while crouched on foot, provided there is enough headroom. It uses the game's own stance transition.
+**MSC-QOL-DEV 2.1.0** is the current development build of MSC Quality of Life for My Summer Car and MSCLoader. It provides sprint-to-stand with a headroom check and adds the native sleep interaction to the white double bed in the large bedroom.
 
 Open **MSC-QOL-DEV** in the native MSCLoader settings. Choose **English**, **Deutsch** or **Suomi** in the first field. The **Player & Controls** setting is enabled by default and can be turned off. MSCLoader saves both preferences.
 
-The 2.0.2 playtest detected native sprint input in both crouch positions. The headroom check falsely treated floor contacts at the lower player pivot as obstructions. Version 2.0.3 starts the probe from the first-person eye height, aligned with the controller, and checks through to the standing height. The opt-in diagnostic remains available. The fix needs in-game verification. The intermittent missing PostLoad callback remains under investigation. SummerSync playtesting is deferred.
+Sprint-to-stand passed all eight manual single-player checks in 2.0.3. Version 2.1.0 removes the temporary sprint and loading diagnostics. The new **Sleep in the double bed** setting under **House & Property** is on by default and changes take effect after loading a world. Single-player acceptance of the Bedroom Upgrade and multiplayer testing are pending. The separate intermittent missing PostLoad callback remains unexplained.
 
 See the [roadmap](ROADMAP.md#english) for planned features and compatibility work.
 
 ## Deutsch
 
-**MSC-QOL-DEV 2.0.3** ist die aktuelle Entwicklungsfassung von MSC Quality of Life für My Summer Car und MSCLoader. Wenn du zu Fuß geduckt bist und deine konfigurierte Sprintsteuerung betätigst, richtet sich die Spielfigur bei ausreichender Kopffreiheit auf. Die Mod verwendet dafür den Aufstehvorgang des Spiels.
+**MSC-QOL-DEV 2.1.0** ist die aktuelle Entwicklungsfassung von MSC Quality of Life für My Summer Car und MSCLoader. Die Mod ermöglicht bei ausreichender Kopffreiheit das Aufstehen per Sprintsteuerung und ergänzt am weißen Doppelbett im großen Schlafzimmer die native Schlafinteraktion.
 
 Öffne **MSC-QOL-DEV** in den nativen MSCLoader-Einstellungen. Im ersten Feld kannst du **English**, **Deutsch** oder **Suomi** wählen. Die Option unter **Spieler & Steuerung** ist standardmäßig aktiviert und lässt sich ausschalten. MSCLoader speichert beide Einstellungen.
 
-Der Spieltest von 2.0.2 bestätigte die native Sprinterkennung in beiden Duckhöhen. Die Kopffreiheitsprüfung wertete Bodenkontakte am unteren Spieler-Pivot fälschlich als Hindernisse. Version 2.0.3 prüft von der Ego-Augenhöhe entlang der Mitte des Controllers bis zur Stehhöhe. Die zuschaltbare Diagnose bleibt verfügbar. Die Korrektur muss im Spiel geprüft werden. Der sporadisch fehlende PostLoad-Aufruf bleibt ungeklärt. SummerSync-Spieltests sind zurückgestellt.
+Die Aufstehfunktion hat in 2.0.3 alle acht manuellen Einzelspieler-Prüfungen bestanden. 2.1.0 entfernt die temporäre Sprint- und Ladediagnostik. Die neue Option **Im Doppelbett schlafen** unter **Haus & Grundstück** ist standardmäßig aktiv. Änderungen gelten beim nächsten Laden einer Welt. Die Einzelspieler-Abnahme des Bedroom Upgrades und die Multiplayer-Tests stehen aus. Der sporadisch fehlende PostLoad-Aufruf bleibt ein separater, ungeklärter Befund.
 
 Geplante Funktionen und Kompatibilitätsarbeiten stehen in der [Roadmap](ROADMAP.md#deutsch).

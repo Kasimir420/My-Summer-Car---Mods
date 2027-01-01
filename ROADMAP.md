@@ -4,7 +4,7 @@
 
 ## English
 
-Development build MSC-QOL-DEV 2.0.3 corrects false clearance hits at the lower player pivot, as confirmed by the 2.0.2 playtest. The new eye-height-to-standing clearance check passed offline regression tests. In-game verification is pending, and the separate intermittent PostLoad finding remains open. The project owner chooses the next feature individually.
+Development build MSC-QOL-DEV 2.1.0 adds native sleeping to the white double bed and removes the temporary sprint and loading diagnostics. Sprint-to-stand passed all eight manual single-player checks in 2.0.3. Bedroom and multiplayer acceptance are pending. The separate intermittent PostLoad finding remains open. The project owner chooses the next feature individually.
 
 ### Garage and pit cover
 
@@ -33,7 +33,7 @@ Development build MSC-QOL-DEV 2.0.3 corrects false clearance hits at the lower p
 ### Boat, home and comfort
 
 - Second forward gear on the native boat shifter, including engine behavior, low-speed stalling, restart and configurable fuel use.
-- White double bed with native sleeping interaction and compatibility with the blue bed.
+- White double bed with native sleeping interaction implemented. Verify sleep, wake position, the setting and the unchanged blue bed in single-player.
 - Coffee machine, microwave, kettle, digital alarm clock and desk fan.
 - Electric shutters, freezer, dishwasher and garage refrigerator.
 - Answering machine for missed NPC calls and analog security cameras.
@@ -62,7 +62,7 @@ Development build MSC-QOL-DEV 2.0.3 corrects false clearance hits at the lower p
 
 ## Deutsch
 
-Die Entwicklungsfassung MSC-QOL-DEV 2.0.3 korrigiert die im Spieltest von 2.0.2 bestätigten falschen Bodentreffer am unteren Spieler-Pivot. Die Freiraumprüfung von der Augenhöhe bis zur Stehhöhe besteht die Offline-Regression. Die Abnahme im Spiel und die Ursache für sporadisch fehlendes PostLoad bleiben offen. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
+Die Entwicklungsfassung MSC-QOL-DEV 2.1.0 ergänzt natives Schlafen am weißen Doppelbett und entfernt die temporäre Sprint- und Ladediagnostik. Die Aufstehfunktion bestand in 2.0.3 alle acht manuellen Einzelspieler-Prüfungen. Die Abnahme des Bedroom Upgrades und die Multiplayer-Tests stehen aus. Der sporadisch fehlende PostLoad-Aufruf bleibt ungeklärt. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
 
 ### Garage und Grubenabdeckung
 
@@ -91,7 +91,7 @@ Die Entwicklungsfassung MSC-QOL-DEV 2.0.3 korrigiert die im Spieltest von 2.0.2 
 ### Boot, Haus und Wohnkomfort
 
 - Zweiter Vorwärtsgang am nativen Bootsschalthebel mit Motorverhalten, Abwürgen bei niedriger Fahrt, Neustart und einstellbarem Kraftstoffverbrauch.
-- Weißes Doppelbett mit nativem Schlafen und Kompatibilität zum blauen Bett.
+- Natives Schlafen am weißen Doppelbett umgesetzt. Einschlafen, Aufwachposition, Einstellung und unverändertes blaues Bett im Einzelspieler prüfen.
 - Kaffeemaschine, Mikrowelle, Wasserkocher, digitaler Wecker und Tischventilator.
 - Elektrische Rollläden, Gefriertruhe, Geschirrspüler und Garagenkühlschrank.
 - Anrufbeantworter für verpasste NPC-Anrufe und analoge Überwachungskameras.
