@@ -4,7 +4,7 @@
 
 ## English
 
-Development build MSC-QOL-DEV 2.0.1 fixes the native stance binding for standing up with the sprint control. The menu and all three settings languages passed in-game testing in 2.0.0. The sprint fix passed offline checks. Manual single-player acceptance of the fix is pending. The project owner chooses the next feature individually.
+Development build MSC-QOL-DEV 2.0.2 adds opt-in diagnostics for world loading and individual sprint attempts. The 2.0.1 playtest still failed to stand the player up. The next verification compares the loader callbacks and identifies the first runtime blocker. The project owner chooses the next feature individually.
 
 ### Garage and pit cover
 
@@ -62,7 +62,7 @@ Development build MSC-QOL-DEV 2.0.1 fixes the native stance binding for standing
 
 ## Deutsch
 
-Die Entwicklungsfassung MSC-QOL-DEV 2.0.1 korrigiert die native Anbindung für das Aufstehen per Sprintsteuerung. Hauptmenü, Einstellungen und alle drei Sprachen wurden mit 2.0.0 im Spiel bestätigt. Die Korrektur ist offline geprüft. Die manuelle Einzelspieler-Abnahme der Aufstehfunktion steht aus. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
+Die Entwicklungsfassung MSC-QOL-DEV 2.0.2 ergänzt eine zuschaltbare Diagnose für den Ladeablauf und einzelne Sprintversuche. Im Spieltest von 2.0.1 stand die Spielfigur weiterhin nicht auf. Bei der nächsten Prüfung werden die Lade-Callbacks verglichen und der erste Abbruchgrund ermittelt. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
 
 ### Garage und Grubenabdeckung
 
