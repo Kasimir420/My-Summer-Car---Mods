@@ -41,6 +41,8 @@ In the 0.15.2 single-player test the catalog was invisible. The log confirmed cr
 
 0.15.4 logs posting, arrival, native phone handoff, payment and parcel pickup. An optional Developer Options setting reports open-order status and remaining delivery time about every 30 real seconds. Vanilla delivery time uses scaled Unity time. Sleeping or setting the clock forward gives no additional delivery progress. The existing minimum of 25% gives a new order 1,250 scaled seconds. The delay of orders already in transit is preserved. Arrival, calls, payment and pickup still need single-player acceptance. SummerSync playtests are pending.
 
+0.15.5 adds an opt-in DEV fast-delivery setting for newly posted catalog orders. It uses exactly 120 scaled seconds and the usual delivery, phone, payment and pickup flow. Existing orders and vanilla parts orders are unaffected. In-game verification is pending.
+
 ### Planned expansions
 - Garage: powered doors, lighting, ventilation, roof windows and workshop equipment.
 - Electrical infrastructure: sockets, extension reels, power strips, expandable fuse panels, meters, timers and backup power.
@@ -93,6 +95,8 @@ Kataloge sind grundsätzlich stationär. KOTI & KORJAAMO bleibt auf dem Wohnzimm
 Im Einzelspieler-Test mit 0.15.2 war der Katalog unsichtbar. Das Log bestätigte seine Erzeugung am Tisch und das Laden der alten Auswahl. Die installierte Ego-Kamera blendet Layer 2 aus, den 0.15.2 dem ganzen Objekt zugewiesen hatte. Hotfix 0.15.3 rendert das Modell auf dem sichtbaren Default-Layer. Nur der Lesecollider bleibt auf Layer 2. Im Einzelspieler-Test mit 0.15.3 wurden der stationäre Katalog sowie Erstellung, Aufnahme, Ablegen, erneutes Aufnehmen und Einwerfen von zwei Umschlägen bestätigt.
 
 0.15.4 protokolliert Einwurf, Ankunft, Übergabe an das native Telefon, Zahlung und Abholung. Eine optionale Einstellung in den Entwickleroptionen meldet etwa alle 30 Echtzeitsekunden den offenen Bestellstatus und die Restlieferzeit. Die Vanilla-Lieferzeit verwendet skalierte Unity-Zeit. Schlafen und direktes Vorspulen schreiben keine zusätzliche Lieferzeit gut. Das bestehende Minimum von 25 % ergibt für neue Bestellungen 1.250 skalierte Sekunden. Laufende Bestellungen behalten ihre Restzeit. Ankunft, Anruf, Zahlung und Abholung sind im Einzelspieler noch zu prüfen. SummerSync-Spieltests stehen aus.
+
+0.15.5 ergänzt die optionale DEV-Schnelllieferung für neu eingeworfene Katalogbestellungen. Sie dauert genau 120 skalierte Sekunden und folgt dem regulären Liefer-, Telefon-, Zahlungs- und Abholablauf. Laufende Bestellungen und Vanilla-Ersatzteilbestellungen bleiben unverändert. Der Ingame-Test steht aus.
 
 ### Geplante Erweiterungen
 - Garage: elektrische Tore, Beleuchtung, Lüftung, Dachfenster und Werkstattausstattung.
