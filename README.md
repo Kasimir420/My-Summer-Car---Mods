@@ -1,23 +1,23 @@
 # MSC Quality of Life
 
-[Roadmap](ROADMAP.md) · [Deutsch](#deutsch)
+[Roadmap](ROADMAP.md) · [Pending tests](PENDING_TESTS.md) · [Deutsch](#deutsch)
 
 ## English
 
-**MSC-QOL-DEV 2.1.1** is the current development build of MSC Quality of Life for My Summer Car and MSCLoader. It provides sprint-to-stand with a headroom check and adds the native sleep interaction to the white double bed in the large bedroom.
+**MSC-QOL-DEV 2.2.0** is the current development build of MSC Quality of Life for My Summer Car and MSCLoader. It adds a second forward gear to the original boat shifter alongside sprint-to-stand and native sleep in the white double bed.
 
 Open **MSC-QOL-DEV** in the native MSCLoader settings. Choose **English**, **Deutsch** or **Suomi** in the first field. The **Player & Controls** setting is enabled by default and can be turned off. MSCLoader saves both preferences.
 
-The single-player test confirmed native sleep and wake at the white double bed when the player was tired enough. The missing SLEEP prompt in the earlier report was the normal fatigue restriction. The double bed is permanently enabled while the mod is active. The shared **Debug Mode** in **Developer Options** is off by default and adds colored MSCLoader diagnostics for loading, sleeping and sprint-to-stand. The 2.1.1 in-game recheck and multiplayer tests are pending. A separate load skipped PostLoad while the mod was disabled at runtime. The origin of that disabled state is unresolved.
+All 14 required single-player checks passed for 2.1.1. In 2.2.0, the original shifter selects R, N, 1 or 2 in single-player. The four Boat settings control added top speed, acceleration relative to the tested second-gear baseline, low-speed stalling and extra fuel consumption. The shared Debug Mode includes boat diagnostics and is off by default. Offline checks passed. The new boat integration still needs single-player verification. The second gear is withheld in SummerSync sessions pending multiplayer verification. The earlier runtime-disabled PostLoad case remains unresolved.
 
 See the [roadmap](ROADMAP.md#english) for planned features and compatibility work.
 
 ## Deutsch
 
-**MSC-QOL-DEV 2.1.1** ist die aktuelle Entwicklungsfassung von MSC Quality of Life für My Summer Car und MSCLoader. Die Mod ermöglicht bei ausreichender Kopffreiheit das Aufstehen per Sprintsteuerung und ergänzt am weißen Doppelbett im großen Schlafzimmer die native Schlafinteraktion.
+**MSC-QOL-DEV 2.2.0** ist die aktuelle Entwicklungsfassung von MSC Quality of Life für My Summer Car und MSCLoader. Die Mod ergänzt den originalen Bootsschalthebel um einen zweiten Vorwärtsgang. Aufstehen per Sprintsteuerung und natives Schlafen am weißen Doppelbett bleiben enthalten.
 
 Öffne **MSC-QOL-DEV** in den nativen MSCLoader-Einstellungen. Im ersten Feld kannst du **English**, **Deutsch** oder **Suomi** wählen. Die Option unter **Spieler & Steuerung** ist standardmäßig aktiviert und lässt sich ausschalten. MSCLoader speichert beide Einstellungen.
 
-Der Einzelspieler-Test bestätigte natives Schlafen und Aufwachen am weißen Doppelbett bei ausreichender Müdigkeit. Der zuvor fehlende SLEEP-Hinweis entsprach der normalen Müdigkeitsvoraussetzung. Das Doppelbett ist bei aktiver Mod dauerhaft nutzbar. Der gemeinsame **Debug-Modus** unter **Entwickleroptionen** ist standardmäßig aus und ergänzt farbige MSCLoader-Diagnosen für Laden, Schlafen und Aufstehen. Die erneute Spielprüfung mit 2.1.1 und Multiplayer-Tests sind offen. In einem separaten Lauf übersprang der Loader PostLoad, weil die Mod zur Laufzeit deaktiviert war. Wie es dazu kam, ist ungeklärt.
+Alle 14 erforderlichen Einzelspieler-Prüfungen für 2.1.1 wurden bestanden. In 2.2.0 schaltet der Originalhebel im Einzelspieler zwischen R, N, 1 und 2. Die Bootseinstellungen regeln zusätzliche Höchstgeschwindigkeit, Beschleunigung relativ zur abgenommenen Abstimmung des zweiten Gangs, Abwürgen bei niedriger Fahrt und Mehrverbrauch. Der gemeinsame Debug-Modus umfasst das Boot und ist standardmäßig aus. Die Offline-Prüfungen sind bestanden. Die neue Integration muss noch im Einzelspieler geprüft werden. Der zweite Gang bleibt in SummerSync-Sitzungen bis zur Multiplayer-Prüfung gesperrt. Der frühere PostLoad-Fall mit zur Laufzeit deaktivierter Mod bleibt ungeklärt.
 
 Geplante Funktionen und Kompatibilitätsarbeiten stehen in der [Roadmap](ROADMAP.md#deutsch).

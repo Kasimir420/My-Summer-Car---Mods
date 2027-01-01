@@ -4,7 +4,7 @@
 
 ## English
 
-MSC-QOL-DEV 2.1.1 integrates the white double bed permanently and consolidates loading, sleep and sprint diagnostics in the default-off Debug Mode with colored native console output. Single-player sleep and wake were confirmed when sufficiently tired. The final-build recheck, multiplayer testing and the origin of the runtime-disabled PostLoad case remain open. The project owner chooses the next feature individually.
+The required 2.1.1 single-player checks passed. Version 2.2.0 integrates the native second boat gear and four drive settings. Single-player verification of 2.2.0 is pending. See [Pending tests](PENDING_TESTS.md) for deferred checks. The project owner chooses the next feature individually.
 
 ### Garage and pit cover
 
@@ -32,8 +32,8 @@ MSC-QOL-DEV 2.1.1 integrates the white double bed permanently and consolidates l
 
 ### Boat, home and comfort
 
-- Second forward gear on the native boat shifter, including engine behavior, low-speed stalling, restart and configurable fuel use.
-- White double bed with native sleeping interaction. Sleep and wake are confirmed when sufficiently tired. Recheck the wake position and the original blue bed on 2.1.1.
+- Implemented in 2.2.0: second forward gear on the native boat shifter, including engine response, low-speed stalling, starter restart and configurable fuel use. Single-player playtest pending.
+- White double bed with native sleeping interaction. Sleep and wake at sufficient fatigue and the original blue bed passed the required 2.1.1 single-player checks.
 - Coffee machine, microwave, kettle, digital alarm clock and desk fan.
 - Electric shutters, freezer, dishwasher and garage refrigerator.
 - Answering machine for missed NPC calls and analog security cameras.
@@ -62,7 +62,7 @@ MSC-QOL-DEV 2.1.1 integrates the white double bed permanently and consolidates l
 
 ## Deutsch
 
-MSC-QOL-DEV 2.1.1 integriert das weiße Doppelbett dauerhaft und bündelt Lade-, Schlaf- und Sprintdiagnosen im standardmäßig ausgeschalteten Debug-Modus mit farbiger Ausgabe in der nativen Konsole. Schlafen und Aufwachen bei ausreichender Müdigkeit wurden im Einzelspieler bestätigt. Die Nachprüfung des Releases, Multiplayer-Tests und die Ursache der Laufzeitdeaktivierung im PostLoad-Fall bleiben offen. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
+Die erforderlichen Einzelspieler-Prüfungen für 2.1.1 wurden bestanden. Version 2.2.0 integriert den nativen zweiten Bootsgang und vier Fahrparameter. Die Einzelspieler-Prüfung von 2.2.0 steht aus. Bewusst zurückgestellte Prüfungen stehen in [Pending tests](PENDING_TESTS.md#deutsch). Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
 
 ### Garage und Grubenabdeckung
 
@@ -90,8 +90,8 @@ MSC-QOL-DEV 2.1.1 integriert das weiße Doppelbett dauerhaft und bündelt Lade-,
 
 ### Boot, Haus und Wohnkomfort
 
-- Zweiter Vorwärtsgang am nativen Bootsschalthebel mit Motorverhalten, Abwürgen bei niedriger Fahrt, Neustart und einstellbarem Kraftstoffverbrauch.
-- Natives Schlafen am weißen Doppelbett. Schlafen und Aufwachen bei ausreichender Müdigkeit sind bestätigt. Aufwachposition und originales blaues Bett mit 2.1.1 nachprüfen.
+- In 2.2.0 umgesetzt: zweiter Vorwärtsgang am nativen Bootsschalthebel mit Motorverhalten, Abwürgen bei niedriger Fahrt, Neustart per Seilzug und einstellbarem Kraftstoffverbrauch. Einzelspieler-Abnahme ausstehend.
+- Natives Schlafen am weißen Doppelbett. Schlafen und Aufwachen bei ausreichender Müdigkeit sowie das originale blaue Bett wurden in 2.1.1 im Einzelspieler geprüft.
 - Kaffeemaschine, Mikrowelle, Wasserkocher, digitaler Wecker und Tischventilator.
 - Elektrische Rollläden, Gefriertruhe, Geschirrspüler und Garagenkühlschrank.
 - Anrufbeantworter für verpasste NPC-Anrufe und analoge Überwachungskameras.
