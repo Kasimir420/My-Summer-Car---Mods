@@ -4,7 +4,7 @@
 
 ## English
 
-Version 2.0.0 provides native MSCLoader settings with English, German and Finnish and a toggle for standing up with the sprint control. Offline checks passed. Manual single-player acceptance is pending. The project owner chooses the next feature individually.
+Development build MSC-QOL-DEV 2.0.0 provides native MSCLoader settings with English, German and Finnish and a toggle for standing up with the sprint control. Offline checks passed. Manual single-player acceptance is pending. The project owner chooses the next feature individually.
 
 ### Garage and pit cover
 
@@ -62,7 +62,7 @@ Version 2.0.0 provides native MSCLoader settings with English, German and Finnis
 
 ## Deutsch
 
-Version 2.0.0 bietet native MSCLoader-Einstellungen auf Englisch, Deutsch und Finnisch sowie eine Option zum Aufstehen über die Sprintsteuerung. Die Offline-Prüfungen sind bestanden. Die manuelle Einzelspieler-Abnahme steht aus. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
+Die Entwicklungsfassung MSC-QOL-DEV 2.0.0 bietet native MSCLoader-Einstellungen auf Englisch, Deutsch und Finnisch sowie eine Option zum Aufstehen über die Sprintsteuerung. Die Offline-Prüfungen sind bestanden. Die manuelle Einzelspieler-Abnahme steht aus. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
 
 ### Garage und Grubenabdeckung
 
