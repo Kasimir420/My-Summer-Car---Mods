@@ -33,7 +33,7 @@ Development build MSC-QOL-DEV 2.1.0 adds native sleeping to the white double bed
 ### Boat, home and comfort
 
 - Second forward gear on the native boat shifter, including engine behavior, low-speed stalling, restart and configurable fuel use.
-- White double bed with native sleeping interaction implemented. Verify sleep, wake position, the setting and the unchanged blue bed in single-player.
+- White double bed with native sleeping interaction. The 2.1.0 single-player test did not show the sleep prompt. Diagnose activation and verify sleep, wake position and the unchanged blue bed.
 - Coffee machine, microwave, kettle, digital alarm clock and desk fan.
 - Electric shutters, freezer, dishwasher and garage refrigerator.
 - Answering machine for missed NPC calls and analog security cameras.
@@ -91,7 +91,7 @@ Die Entwicklungsfassung MSC-QOL-DEV 2.1.0 ergänzt natives Schlafen am weißen D
 ### Boot, Haus und Wohnkomfort
 
 - Zweiter Vorwärtsgang am nativen Bootsschalthebel mit Motorverhalten, Abwürgen bei niedriger Fahrt, Neustart und einstellbarem Kraftstoffverbrauch.
-- Natives Schlafen am weißen Doppelbett umgesetzt. Einschlafen, Aufwachposition, Einstellung und unverändertes blaues Bett im Einzelspieler prüfen.
+- Natives Schlafen am weißen Doppelbett. Im Einzelspieler-Test von 2.1.0 fehlte der Schlafhinweis. Aktivierung untersuchen und Einschlafen, Aufwachposition sowie das unveränderte blaue Bett prüfen.
 - Kaffeemaschine, Mikrowelle, Wasserkocher, digitaler Wecker und Tischventilator.
 - Elektrische Rollläden, Gefriertruhe, Geschirrspüler und Garagenkühlschrank.
 - Anrufbeantworter für verpasste NPC-Anrufe und analoge Überwachungskameras.

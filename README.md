@@ -8,7 +8,7 @@
 
 Open **MSC-QOL-DEV** in the native MSCLoader settings. Choose **English**, **Deutsch** or **Suomi** in the first field. The **Player & Controls** setting is enabled by default and can be turned off. MSCLoader saves both preferences.
 
-Sprint-to-stand passed all eight manual single-player checks in 2.0.3. Version 2.1.0 removes the temporary sprint and loading diagnostics. The new **Sleep in the double bed** setting under **House & Property** is on by default and changes take effect after loading a world. Single-player acceptance of the Bedroom Upgrade and multiplayer testing are pending. The separate intermittent missing PostLoad callback remains unexplained.
+Sprint-to-stand passed all eight manual single-player checks in 2.0.3. Version 2.1.0 removes the temporary sprint and loading diagnostics. The white double bed did not display the native sleep prompt in the 2.1.0 single-player test. A recorded load successfully bound the sleep rig, and a separate load did not record the mod's PostLoad callback. The failed interaction is still under investigation. Multiplayer testing is pending.
 
 See the [roadmap](ROADMAP.md#english) for planned features and compatibility work.
 
@@ -18,6 +18,6 @@ See the [roadmap](ROADMAP.md#english) for planned features and compatibility wor
 
 Öffne **MSC-QOL-DEV** in den nativen MSCLoader-Einstellungen. Im ersten Feld kannst du **English**, **Deutsch** oder **Suomi** wählen. Die Option unter **Spieler & Steuerung** ist standardmäßig aktiviert und lässt sich ausschalten. MSCLoader speichert beide Einstellungen.
 
-Die Aufstehfunktion hat in 2.0.3 alle acht manuellen Einzelspieler-Prüfungen bestanden. 2.1.0 entfernt die temporäre Sprint- und Ladediagnostik. Die neue Option **Im Doppelbett schlafen** unter **Haus & Grundstück** ist standardmäßig aktiv. Änderungen gelten beim nächsten Laden einer Welt. Die Einzelspieler-Abnahme des Bedroom Upgrades und die Multiplayer-Tests stehen aus. Der sporadisch fehlende PostLoad-Aufruf bleibt ein separater, ungeklärter Befund.
+Die Aufstehfunktion hat in 2.0.3 alle acht manuellen Einzelspieler-Prüfungen bestanden. 2.1.0 entfernt die temporäre Sprint- und Ladediagnostik. Im Einzelspieler-Test von 2.1.0 erschien am weißen Doppelbett kein nativer Schlafhinweis. Ein Ladeprotokoll bestätigt die Anbindung des Schlafobjekts. In einem anderen Durchlauf fehlt der PostLoad-Aufruf der Mod. Die fehlgeschlagene Interaktion wird weiter untersucht. Multiplayer-Tests stehen aus.
 
 Geplante Funktionen und Kompatibilitätsarbeiten stehen in der [Roadmap](ROADMAP.md#deutsch).
