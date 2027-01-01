@@ -4,7 +4,7 @@
 
 ## English
 
-Development build MSC-QOL-DEV 2.0.2 adds opt-in diagnostics for world loading and individual sprint attempts. The 2.0.1 playtest still failed to stand the player up. The next verification compares the loader callbacks and identifies the first runtime blocker. The project owner chooses the next feature individually.
+Development build MSC-QOL-DEV 2.0.3 corrects false clearance hits at the lower player pivot, as confirmed by the 2.0.2 playtest. The new eye-height-to-standing clearance check passed offline regression tests. In-game verification is pending, and the separate intermittent PostLoad finding remains open. The project owner chooses the next feature individually.
 
 ### Garage and pit cover
 
@@ -62,7 +62,7 @@ Development build MSC-QOL-DEV 2.0.2 adds opt-in diagnostics for world loading an
 
 ## Deutsch
 
-Die Entwicklungsfassung MSC-QOL-DEV 2.0.2 ergänzt eine zuschaltbare Diagnose für den Ladeablauf und einzelne Sprintversuche. Im Spieltest von 2.0.1 stand die Spielfigur weiterhin nicht auf. Bei der nächsten Prüfung werden die Lade-Callbacks verglichen und der erste Abbruchgrund ermittelt. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
+Die Entwicklungsfassung MSC-QOL-DEV 2.0.3 korrigiert die im Spieltest von 2.0.2 bestätigten falschen Bodentreffer am unteren Spieler-Pivot. Die Freiraumprüfung von der Augenhöhe bis zur Stehhöhe besteht die Offline-Regression. Die Abnahme im Spiel und die Ursache für sporadisch fehlendes PostLoad bleiben offen. Der Projektinhaber wählt die jeweils nächste Funktion einzeln aus.
 
 ### Garage und Grubenabdeckung
 
